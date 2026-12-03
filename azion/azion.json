@@ -3,7 +3,7 @@
   "bucket": "diagram",
   "preset": "nuxt",
   "env": "production",
-  "prefix": "20261008181525",
+  "prefix": "20261203152023",
   "rotate-prefix": true,
   "not-first-run": true,
   "function": [
@@ -63,6 +63,16 @@
         "id": 704781,
         "name": "Execute Nuxt Function",
         "phase": "request"
+      },
+      {
+        "id": 704775,
+        "name": "enable gzip",
+        "phase": "response"
+      },
+      {
+        "id": 704795,
+        "name": "debug",
+        "phase": "response"
       }
     ]
   },
