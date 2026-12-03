@@ -1,0 +1,1282 @@
+{
+  "vendor": "AWS",
+  "family": "AWS",
+  "prefix": "aws-",
+  "source": {
+    "url": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "page": "https://aws.amazon.com/architecture/icons/",
+    "release": "Icon-package_07312026 (Q3 2026, released 2026-07-31)",
+    "retrievedAt": "2026-10-16"
+  },
+  "license": {
+    "name": "AWS Architecture Icons usage permission (AWS Architecture Icons page) + AWS Site Terms + AWS Trademark Guidelines",
+    "termsUrl": "https://aws.amazon.com/architecture/icons/",
+    "summary": "AWS states it allows customers and partners to use the Architecture Icons toolkits and assets to create architecture diagrams, and to put icons in whitepapers, presentations, data sheets, and posters. No separate open-source license is published with the package; the AWS Site Terms reserve copyright and say materials downloaded from the site are subject to the Site Terms unless a separate license applies, and the AWS Trademark Guidelines restrict use of AWS marks and forbid altering logos. Modification beyond format normalization (cropping, recoloring, reshaping) is not permitted, and redistribution of the raw icon files is not expressly granted.",
+    "allowsArchitectureDiagrams": true,
+    "allowsRedistributionInOpenSourcePackage": "unclear",
+    "attribution": "Amazon Web Services, AWS, and the AWS service names and icons are trademarks of Amazon.com, Inc. or its affiliates. Icons from the AWS Architecture Icons package (https://aws.amazon.com/architecture/icons/)."
+  },
+  "icons": [
+    {
+      "name": "aws-amplify",
+      "label": "Amplify",
+      "category": "Front-End Web & Mobile",
+      "keywords": [
+        "frontend",
+        "hosting",
+        "web apps"
+      ],
+      "file": "aws-amplify.svg"
+    },
+    {
+      "name": "aws-api-gateway",
+      "label": "API Gateway",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "api",
+        "gateway",
+        "rest",
+        "http"
+      ],
+      "file": "aws-api-gateway.svg"
+    },
+    {
+      "name": "aws-app-runner",
+      "label": "App Runner",
+      "category": "Compute",
+      "keywords": [
+        "containers",
+        "web apps",
+        "paas"
+      ],
+      "file": "aws-app-runner.svg"
+    },
+    {
+      "name": "aws-appconfig",
+      "label": "AppConfig",
+      "category": "Management & Governance",
+      "keywords": [
+        "feature flags",
+        "configuration"
+      ],
+      "file": "aws-appconfig.svg"
+    },
+    {
+      "name": "aws-application-load-balancer",
+      "label": "Application Load Balancer",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "alb",
+        "load balancer",
+        "l7"
+      ],
+      "file": "aws-application-load-balancer.svg"
+    },
+    {
+      "name": "aws-appsync",
+      "label": "AppSync",
+      "category": "Application Integration",
+      "keywords": [
+        "graphql",
+        "api"
+      ],
+      "file": "aws-appsync.svg"
+    },
+    {
+      "name": "aws-athena",
+      "label": "Athena",
+      "category": "Analytics",
+      "keywords": [
+        "sql",
+        "query",
+        "analytics"
+      ],
+      "file": "aws-athena.svg"
+    },
+    {
+      "name": "aws-aurora",
+      "label": "Aurora",
+      "category": "Databases",
+      "keywords": [
+        "sql",
+        "relational database",
+        "postgres",
+        "mysql"
+      ],
+      "file": "aws-aurora.svg"
+    },
+    {
+      "name": "aws-backup",
+      "label": "Backup",
+      "category": "Storage",
+      "keywords": [
+        "backup",
+        "recovery"
+      ],
+      "file": "aws-backup.svg"
+    },
+    {
+      "name": "aws-bedrock",
+      "label": "Bedrock",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "ai",
+        "llm",
+        "generative ai",
+        "inference"
+      ],
+      "file": "aws-bedrock.svg"
+    },
+    {
+      "name": "aws-bedrock-agentcore",
+      "label": "Bedrock AgentCore",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "ai agents",
+        "agents"
+      ],
+      "file": "aws-bedrock-agentcore.svg"
+    },
+    {
+      "name": "aws-certificate-manager",
+      "label": "Certificate Manager",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "acm",
+        "tls",
+        "ssl",
+        "certificates"
+      ],
+      "file": "aws-certificate-manager.svg"
+    },
+    {
+      "name": "aws-client",
+      "label": "Client",
+      "category": "General",
+      "keywords": [
+        "client",
+        "desktop",
+        "browser"
+      ],
+      "file": "aws-client.svg"
+    },
+    {
+      "name": "aws-cloud-development-kit",
+      "label": "Cloud Development Kit",
+      "category": "Developer Tools",
+      "keywords": [
+        "cdk",
+        "iac"
+      ],
+      "file": "aws-cloud-development-kit.svg"
+    },
+    {
+      "name": "aws-cloud-wan",
+      "label": "Cloud WAN",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "wan",
+        "global network"
+      ],
+      "file": "aws-cloud-wan.svg"
+    },
+    {
+      "name": "aws-cloudformation",
+      "label": "CloudFormation",
+      "category": "Management & Governance",
+      "keywords": [
+        "infrastructure as code",
+        "iac"
+      ],
+      "file": "aws-cloudformation.svg"
+    },
+    {
+      "name": "aws-cloudfront",
+      "label": "CloudFront",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "cdn",
+        "edge",
+        "cache",
+        "content delivery"
+      ],
+      "file": "aws-cloudfront.svg"
+    },
+    {
+      "name": "aws-cloudfront-edge-location",
+      "label": "CloudFront Edge Location",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "edge",
+        "pop",
+        "cdn"
+      ],
+      "file": "aws-cloudfront-edge-location.svg"
+    },
+    {
+      "name": "aws-cloudfront-functions",
+      "label": "CloudFront Functions",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "edge functions",
+        "serverless",
+        "edge"
+      ],
+      "file": "aws-cloudfront-functions.svg"
+    },
+    {
+      "name": "aws-cloudhsm",
+      "label": "CloudHSM",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "hsm",
+        "keys",
+        "encryption"
+      ],
+      "file": "aws-cloudhsm.svg"
+    },
+    {
+      "name": "aws-cloudtrail",
+      "label": "CloudTrail",
+      "category": "Management & Governance",
+      "keywords": [
+        "audit",
+        "logs"
+      ],
+      "file": "aws-cloudtrail.svg"
+    },
+    {
+      "name": "aws-cloudwatch",
+      "label": "CloudWatch",
+      "category": "Management & Governance",
+      "keywords": [
+        "monitoring",
+        "metrics",
+        "logs",
+        "observability"
+      ],
+      "file": "aws-cloudwatch.svg"
+    },
+    {
+      "name": "aws-codebuild",
+      "label": "CodeBuild",
+      "category": "Developer Tools",
+      "keywords": [
+        "ci",
+        "build"
+      ],
+      "file": "aws-codebuild.svg"
+    },
+    {
+      "name": "aws-codepipeline",
+      "label": "CodePipeline",
+      "category": "Developer Tools",
+      "keywords": [
+        "ci/cd",
+        "pipeline"
+      ],
+      "file": "aws-codepipeline.svg"
+    },
+    {
+      "name": "aws-cognito",
+      "label": "Cognito",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "authentication",
+        "user pools",
+        "identity"
+      ],
+      "file": "aws-cognito.svg"
+    },
+    {
+      "name": "aws-comprehend",
+      "label": "Comprehend",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "nlp",
+        "text analysis"
+      ],
+      "file": "aws-comprehend.svg"
+    },
+    {
+      "name": "aws-config",
+      "label": "Config",
+      "category": "Management & Governance",
+      "keywords": [
+        "compliance",
+        "configuration"
+      ],
+      "file": "aws-config.svg"
+    },
+    {
+      "name": "aws-data-firehose",
+      "label": "Data Firehose",
+      "category": "Analytics",
+      "keywords": [
+        "streaming",
+        "delivery",
+        "logs"
+      ],
+      "file": "aws-data-firehose.svg"
+    },
+    {
+      "name": "aws-database-migration-service",
+      "label": "Database Migration Service",
+      "category": "Databases",
+      "keywords": [
+        "dms",
+        "migration",
+        "database"
+      ],
+      "file": "aws-database-migration-service.svg"
+    },
+    {
+      "name": "aws-direct-connect",
+      "label": "Direct Connect",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "private connectivity",
+        "interconnect",
+        "hybrid"
+      ],
+      "file": "aws-direct-connect.svg"
+    },
+    {
+      "name": "aws-distro-for-opentelemetry",
+      "label": "Distro for OpenTelemetry",
+      "category": "Management & Governance",
+      "keywords": [
+        "opentelemetry",
+        "tracing",
+        "observability"
+      ],
+      "file": "aws-distro-for-opentelemetry.svg"
+    },
+    {
+      "name": "aws-documentdb",
+      "label": "DocumentDB",
+      "category": "Databases",
+      "keywords": [
+        "nosql",
+        "document database",
+        "mongodb"
+      ],
+      "file": "aws-documentdb.svg"
+    },
+    {
+      "name": "aws-dynamodb",
+      "label": "DynamoDB",
+      "category": "Databases",
+      "keywords": [
+        "nosql",
+        "key-value",
+        "kv",
+        "database"
+      ],
+      "file": "aws-dynamodb.svg"
+    },
+    {
+      "name": "aws-ebs",
+      "label": "EBS",
+      "category": "Storage",
+      "keywords": [
+        "block storage",
+        "volume",
+        "disk"
+      ],
+      "file": "aws-ebs.svg"
+    },
+    {
+      "name": "aws-ec2",
+      "label": "EC2",
+      "category": "Compute",
+      "keywords": [
+        "compute",
+        "virtual machine",
+        "vm",
+        "instance"
+      ],
+      "file": "aws-ec2.svg"
+    },
+    {
+      "name": "aws-ec2-auto-scaling",
+      "label": "EC2 Auto Scaling",
+      "category": "Compute",
+      "keywords": [
+        "autoscaling",
+        "compute"
+      ],
+      "file": "aws-ec2-auto-scaling.svg"
+    },
+    {
+      "name": "aws-ecr",
+      "label": "ECR",
+      "category": "Containers",
+      "keywords": [
+        "container registry",
+        "images"
+      ],
+      "file": "aws-ecr.svg"
+    },
+    {
+      "name": "aws-ecs",
+      "label": "ECS",
+      "category": "Containers",
+      "keywords": [
+        "containers",
+        "docker",
+        "orchestration"
+      ],
+      "file": "aws-ecs.svg"
+    },
+    {
+      "name": "aws-efs",
+      "label": "EFS",
+      "category": "Storage",
+      "keywords": [
+        "file storage",
+        "nfs"
+      ],
+      "file": "aws-efs.svg"
+    },
+    {
+      "name": "aws-eks",
+      "label": "EKS",
+      "category": "Containers",
+      "keywords": [
+        "kubernetes",
+        "k8s",
+        "containers"
+      ],
+      "file": "aws-eks.svg"
+    },
+    {
+      "name": "aws-elastic-beanstalk",
+      "label": "Elastic Beanstalk",
+      "category": "Compute",
+      "keywords": [
+        "paas",
+        "application hosting"
+      ],
+      "file": "aws-elastic-beanstalk.svg"
+    },
+    {
+      "name": "aws-elastic-load-balancing",
+      "label": "Elastic Load Balancing",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "load balancer",
+        "elb",
+        "traffic"
+      ],
+      "file": "aws-elastic-load-balancing.svg"
+    },
+    {
+      "name": "aws-elasticache",
+      "label": "ElastiCache",
+      "category": "Databases",
+      "keywords": [
+        "cache",
+        "redis",
+        "valkey",
+        "memcached"
+      ],
+      "file": "aws-elasticache.svg"
+    },
+    {
+      "name": "aws-elemental-mediaconvert",
+      "label": "Elemental MediaConvert",
+      "category": "Media Services",
+      "keywords": [
+        "video",
+        "transcoding"
+      ],
+      "file": "aws-elemental-mediaconvert.svg"
+    },
+    {
+      "name": "aws-elemental-mediapackage",
+      "label": "Elemental MediaPackage",
+      "category": "Media Services",
+      "keywords": [
+        "video",
+        "packaging",
+        "streaming"
+      ],
+      "file": "aws-elemental-mediapackage.svg"
+    },
+    {
+      "name": "aws-eventbridge",
+      "label": "EventBridge",
+      "category": "Application Integration",
+      "keywords": [
+        "events",
+        "event bus"
+      ],
+      "file": "aws-eventbridge.svg"
+    },
+    {
+      "name": "aws-fargate",
+      "label": "Fargate",
+      "category": "Containers",
+      "keywords": [
+        "serverless containers"
+      ],
+      "file": "aws-fargate.svg"
+    },
+    {
+      "name": "aws-firewall-manager",
+      "label": "Firewall Manager",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "firewall",
+        "policy",
+        "security"
+      ],
+      "file": "aws-firewall-manager.svg"
+    },
+    {
+      "name": "aws-fsx",
+      "label": "FSx",
+      "category": "Storage",
+      "keywords": [
+        "file storage"
+      ],
+      "file": "aws-fsx.svg"
+    },
+    {
+      "name": "aws-global-accelerator",
+      "label": "Global Accelerator",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "anycast",
+        "acceleration",
+        "edge"
+      ],
+      "file": "aws-global-accelerator.svg"
+    },
+    {
+      "name": "aws-glue",
+      "label": "Glue",
+      "category": "Analytics",
+      "keywords": [
+        "etl",
+        "data catalog"
+      ],
+      "file": "aws-glue.svg"
+    },
+    {
+      "name": "aws-guardduty",
+      "label": "GuardDuty",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "threat detection",
+        "security"
+      ],
+      "file": "aws-guardduty.svg"
+    },
+    {
+      "name": "aws-iam",
+      "label": "IAM",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "identity",
+        "access",
+        "permissions"
+      ],
+      "file": "aws-iam.svg"
+    },
+    {
+      "name": "aws-iam-identity-center",
+      "label": "IAM Identity Center",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "sso",
+        "identity"
+      ],
+      "file": "aws-iam-identity-center.svg"
+    },
+    {
+      "name": "aws-inspector",
+      "label": "Inspector",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "vulnerability scanning"
+      ],
+      "file": "aws-inspector.svg"
+    },
+    {
+      "name": "aws-interactive-video-service",
+      "label": "IVS",
+      "category": "Media Services",
+      "keywords": [
+        "live streaming",
+        "video"
+      ],
+      "file": "aws-interactive-video-service.svg"
+    },
+    {
+      "name": "aws-internet",
+      "label": "Internet",
+      "category": "General",
+      "keywords": [
+        "internet",
+        "cloud",
+        "web"
+      ],
+      "file": "aws-internet.svg"
+    },
+    {
+      "name": "aws-kendra",
+      "label": "Kendra",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "enterprise search"
+      ],
+      "file": "aws-kendra.svg"
+    },
+    {
+      "name": "aws-kinesis",
+      "label": "Kinesis",
+      "category": "Analytics",
+      "keywords": [
+        "streaming",
+        "data streams"
+      ],
+      "file": "aws-kinesis.svg"
+    },
+    {
+      "name": "aws-kinesis-data-streams",
+      "label": "Kinesis Data Streams",
+      "category": "Analytics",
+      "keywords": [
+        "streaming",
+        "events"
+      ],
+      "file": "aws-kinesis-data-streams.svg"
+    },
+    {
+      "name": "aws-kms",
+      "label": "KMS",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "encryption",
+        "keys"
+      ],
+      "file": "aws-kms.svg"
+    },
+    {
+      "name": "aws-lambda",
+      "label": "Lambda",
+      "category": "Compute",
+      "keywords": [
+        "serverless",
+        "functions",
+        "faas"
+      ],
+      "file": "aws-lambda.svg"
+    },
+    {
+      "name": "aws-lambda-function",
+      "label": "Lambda Function",
+      "category": "Compute",
+      "keywords": [
+        "function",
+        "serverless"
+      ],
+      "file": "aws-lambda-function.svg"
+    },
+    {
+      "name": "aws-lightsail",
+      "label": "Lightsail",
+      "category": "Compute",
+      "keywords": [
+        "vps",
+        "compute"
+      ],
+      "file": "aws-lightsail.svg"
+    },
+    {
+      "name": "aws-local-zones",
+      "label": "Local Zones",
+      "category": "Compute",
+      "keywords": [
+        "edge",
+        "low latency"
+      ],
+      "file": "aws-local-zones.svg"
+    },
+    {
+      "name": "aws-managed-grafana",
+      "label": "Managed Grafana",
+      "category": "Management & Governance",
+      "keywords": [
+        "grafana",
+        "dashboards",
+        "observability"
+      ],
+      "file": "aws-managed-grafana.svg"
+    },
+    {
+      "name": "aws-managed-service-for-apache-flink",
+      "label": "Managed Service for Apache Flink",
+      "category": "Analytics",
+      "keywords": [
+        "flink",
+        "stream processing"
+      ],
+      "file": "aws-managed-service-for-apache-flink.svg"
+    },
+    {
+      "name": "aws-managed-service-for-prometheus",
+      "label": "Managed Service for Prometheus",
+      "category": "Management & Governance",
+      "keywords": [
+        "prometheus",
+        "metrics"
+      ],
+      "file": "aws-managed-service-for-prometheus.svg"
+    },
+    {
+      "name": "aws-memorydb",
+      "label": "MemoryDB",
+      "category": "Databases",
+      "keywords": [
+        "redis",
+        "in-memory database",
+        "cache"
+      ],
+      "file": "aws-memorydb.svg"
+    },
+    {
+      "name": "aws-mobile-client",
+      "label": "Mobile client",
+      "category": "General",
+      "keywords": [
+        "mobile",
+        "phone",
+        "client"
+      ],
+      "file": "aws-mobile-client.svg"
+    },
+    {
+      "name": "aws-mq",
+      "label": "Amazon MQ",
+      "category": "Application Integration",
+      "keywords": [
+        "message broker",
+        "rabbitmq",
+        "activemq"
+      ],
+      "file": "aws-mq.svg"
+    },
+    {
+      "name": "aws-msk",
+      "label": "MSK",
+      "category": "Analytics",
+      "keywords": [
+        "kafka",
+        "streaming"
+      ],
+      "file": "aws-msk.svg"
+    },
+    {
+      "name": "aws-neptune",
+      "label": "Neptune",
+      "category": "Databases",
+      "keywords": [
+        "graph database"
+      ],
+      "file": "aws-neptune.svg"
+    },
+    {
+      "name": "aws-network-firewall",
+      "label": "Network Firewall",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "firewall",
+        "network security"
+      ],
+      "file": "aws-network-firewall.svg"
+    },
+    {
+      "name": "aws-network-load-balancer",
+      "label": "Network Load Balancer",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "nlb",
+        "load balancer",
+        "l4"
+      ],
+      "file": "aws-network-load-balancer.svg"
+    },
+    {
+      "name": "aws-nova",
+      "label": "Nova",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "foundation models",
+        "ai"
+      ],
+      "file": "aws-nova.svg"
+    },
+    {
+      "name": "aws-office-building",
+      "label": "Office building",
+      "category": "General",
+      "keywords": [
+        "corporate data center",
+        "on-premises"
+      ],
+      "file": "aws-office-building.svg"
+    },
+    {
+      "name": "aws-opensearch-service",
+      "label": "OpenSearch Service",
+      "category": "Analytics",
+      "keywords": [
+        "search",
+        "logs",
+        "vector search"
+      ],
+      "file": "aws-opensearch-service.svg"
+    },
+    {
+      "name": "aws-organizations",
+      "label": "Organizations",
+      "category": "Management & Governance",
+      "keywords": [
+        "accounts",
+        "governance"
+      ],
+      "file": "aws-organizations.svg"
+    },
+    {
+      "name": "aws-outposts",
+      "label": "Outposts",
+      "category": "Compute",
+      "keywords": [
+        "on-premises",
+        "hybrid",
+        "edge"
+      ],
+      "file": "aws-outposts.svg"
+    },
+    {
+      "name": "aws-private-certificate-authority",
+      "label": "Private Certificate Authority",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "pki",
+        "ca",
+        "certificates"
+      ],
+      "file": "aws-private-certificate-authority.svg"
+    },
+    {
+      "name": "aws-privatelink",
+      "label": "PrivateLink",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "private connectivity",
+        "endpoint"
+      ],
+      "file": "aws-privatelink.svg"
+    },
+    {
+      "name": "aws-q",
+      "label": "Amazon Q",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "ai assistant",
+        "generative ai"
+      ],
+      "file": "aws-q.svg"
+    },
+    {
+      "name": "aws-rds",
+      "label": "RDS",
+      "category": "Databases",
+      "keywords": [
+        "sql",
+        "relational database",
+        "postgres",
+        "mysql"
+      ],
+      "file": "aws-rds.svg"
+    },
+    {
+      "name": "aws-redshift",
+      "label": "Redshift",
+      "category": "Analytics",
+      "keywords": [
+        "data warehouse",
+        "analytics"
+      ],
+      "file": "aws-redshift.svg"
+    },
+    {
+      "name": "aws-rekognition",
+      "label": "Rekognition",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "computer vision",
+        "image analysis"
+      ],
+      "file": "aws-rekognition.svg"
+    },
+    {
+      "name": "aws-route-53",
+      "label": "Route 53",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "dns",
+        "domain",
+        "routing"
+      ],
+      "file": "aws-route-53.svg"
+    },
+    {
+      "name": "aws-s3",
+      "label": "S3",
+      "category": "Storage",
+      "keywords": [
+        "object storage",
+        "bucket",
+        "blob"
+      ],
+      "file": "aws-s3.svg"
+    },
+    {
+      "name": "aws-s3-bucket",
+      "label": "S3 Bucket",
+      "category": "Storage",
+      "keywords": [
+        "bucket",
+        "object storage"
+      ],
+      "file": "aws-s3-bucket.svg"
+    },
+    {
+      "name": "aws-s3-glacier",
+      "label": "S3 Glacier",
+      "category": "Storage",
+      "keywords": [
+        "archive",
+        "cold storage"
+      ],
+      "file": "aws-s3-glacier.svg"
+    },
+    {
+      "name": "aws-s3-vectors",
+      "label": "S3 Vectors",
+      "category": "Storage",
+      "keywords": [
+        "vector search",
+        "embeddings",
+        "ai"
+      ],
+      "file": "aws-s3-vectors.svg"
+    },
+    {
+      "name": "aws-sagemaker",
+      "label": "SageMaker",
+      "category": "Analytics",
+      "keywords": [
+        "machine learning",
+        "ml",
+        "data",
+        "analytics"
+      ],
+      "file": "aws-sagemaker.svg"
+    },
+    {
+      "name": "aws-sagemaker-ai",
+      "label": "SageMaker AI",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "machine learning",
+        "ml",
+        "training",
+        "inference"
+      ],
+      "file": "aws-sagemaker-ai.svg"
+    },
+    {
+      "name": "aws-secrets-manager",
+      "label": "Secrets Manager",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "secrets",
+        "credentials"
+      ],
+      "file": "aws-secrets-manager.svg"
+    },
+    {
+      "name": "aws-security-hub",
+      "label": "Security Hub",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "security posture",
+        "findings"
+      ],
+      "file": "aws-security-hub.svg"
+    },
+    {
+      "name": "aws-server",
+      "label": "Server",
+      "category": "General",
+      "keywords": [
+        "server",
+        "on-premises",
+        "origin"
+      ],
+      "file": "aws-server.svg"
+    },
+    {
+      "name": "aws-ses",
+      "label": "SES",
+      "category": "Business Applications",
+      "keywords": [
+        "email"
+      ],
+      "file": "aws-ses.svg"
+    },
+    {
+      "name": "aws-shield",
+      "label": "Shield",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "ddos",
+        "protection",
+        "security"
+      ],
+      "file": "aws-shield.svg"
+    },
+    {
+      "name": "aws-site-to-site-vpn",
+      "label": "Site-to-Site VPN",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "vpn",
+        "tunnel",
+        "hybrid"
+      ],
+      "file": "aws-site-to-site-vpn.svg"
+    },
+    {
+      "name": "aws-sns",
+      "label": "SNS",
+      "category": "Application Integration",
+      "keywords": [
+        "pub/sub",
+        "notifications",
+        "messaging"
+      ],
+      "file": "aws-sns.svg"
+    },
+    {
+      "name": "aws-sqs",
+      "label": "SQS",
+      "category": "Application Integration",
+      "keywords": [
+        "queue",
+        "messaging"
+      ],
+      "file": "aws-sqs.svg"
+    },
+    {
+      "name": "aws-step-functions",
+      "label": "Step Functions",
+      "category": "Application Integration",
+      "keywords": [
+        "workflow",
+        "orchestration"
+      ],
+      "file": "aws-step-functions.svg"
+    },
+    {
+      "name": "aws-storage-gateway",
+      "label": "Storage Gateway",
+      "category": "Storage",
+      "keywords": [
+        "hybrid storage"
+      ],
+      "file": "aws-storage-gateway.svg"
+    },
+    {
+      "name": "aws-systems-manager",
+      "label": "Systems Manager",
+      "category": "Management & Governance",
+      "keywords": [
+        "operations",
+        "management"
+      ],
+      "file": "aws-systems-manager.svg"
+    },
+    {
+      "name": "aws-textract",
+      "label": "Textract",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "ocr",
+        "document analysis"
+      ],
+      "file": "aws-textract.svg"
+    },
+    {
+      "name": "aws-timestream",
+      "label": "Timestream",
+      "category": "Databases",
+      "keywords": [
+        "time series database"
+      ],
+      "file": "aws-timestream.svg"
+    },
+    {
+      "name": "aws-transcribe",
+      "label": "Transcribe",
+      "category": "Artificial Intelligence",
+      "keywords": [
+        "speech to text"
+      ],
+      "file": "aws-transcribe.svg"
+    },
+    {
+      "name": "aws-transit-gateway",
+      "label": "Transit Gateway",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "network hub",
+        "routing"
+      ],
+      "file": "aws-transit-gateway.svg"
+    },
+    {
+      "name": "aws-user",
+      "label": "User",
+      "category": "General",
+      "keywords": [
+        "user",
+        "person",
+        "actor"
+      ],
+      "file": "aws-user.svg"
+    },
+    {
+      "name": "aws-users",
+      "label": "Users",
+      "category": "General",
+      "keywords": [
+        "users",
+        "people",
+        "actors"
+      ],
+      "file": "aws-users.svg"
+    },
+    {
+      "name": "aws-verified-access",
+      "label": "Verified Access",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "zero trust",
+        "access"
+      ],
+      "file": "aws-verified-access.svg"
+    },
+    {
+      "name": "aws-verified-permissions",
+      "label": "Verified Permissions",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "authorization",
+        "policy"
+      ],
+      "file": "aws-verified-permissions.svg"
+    },
+    {
+      "name": "aws-vpc",
+      "label": "Amazon VPC",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "vpc",
+        "network",
+        "private network"
+      ],
+      "file": "aws-vpc.svg"
+    },
+    {
+      "name": "aws-vpc-internet-gateway",
+      "label": "Internet Gateway",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "igw",
+        "vpc",
+        "network"
+      ],
+      "file": "aws-vpc-internet-gateway.svg"
+    },
+    {
+      "name": "aws-vpc-lattice",
+      "label": "VPC Lattice",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "service network",
+        "connectivity"
+      ],
+      "file": "aws-vpc-lattice.svg"
+    },
+    {
+      "name": "aws-vpc-nat-gateway",
+      "label": "NAT Gateway",
+      "category": "Networking & Content Delivery",
+      "keywords": [
+        "nat",
+        "vpc",
+        "network"
+      ],
+      "file": "aws-vpc-nat-gateway.svg"
+    },
+    {
+      "name": "aws-waf",
+      "label": "WAF",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "web application firewall",
+        "security",
+        "bot"
+      ],
+      "file": "aws-waf.svg"
+    },
+    {
+      "name": "aws-waf-bot-control",
+      "label": "WAF Bot Control",
+      "category": "Security, Identity & Compliance",
+      "keywords": [
+        "bot protection",
+        "bot management"
+      ],
+      "file": "aws-waf-bot-control.svg"
+    },
+    {
+      "name": "aws-wavelength",
+      "label": "Wavelength",
+      "category": "Compute",
+      "keywords": [
+        "5g",
+        "edge",
+        "mobile"
+      ],
+      "file": "aws-wavelength.svg"
+    },
+    {
+      "name": "aws-x-ray",
+      "label": "X-Ray",
+      "category": "Developer Tools",
+      "keywords": [
+        "tracing",
+        "observability"
+      ],
+      "file": "aws-x-ray.svg"
+    }
+  ]
+}

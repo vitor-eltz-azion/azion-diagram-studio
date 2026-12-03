@@ -6,7 +6,7 @@ import CommandMenuGroup from '@aziontech/webkit/command-menu-group'
 import CommandMenuItem from '@aziontech/webkit/command-menu-item'
 import CommandMenuEmpty from '@aziontech/webkit/command-menu-empty'
 import type { NodeShape } from '~/data/types'
-import { iconCatalog, iconLabel } from '~/data/icons'
+import { iconCatalog, iconFamilies, iconLabel } from '~/data/icons'
 // Searchable picker for adding a component (⌘K) or replacing a component's icon.
 const props = defineProps<{ mode: 'add' | 'icon' }>()
 const open = defineModel<boolean>('open', { required: true })
@@ -18,10 +18,11 @@ const shapes: { value: NodeShape; label: string; icon: string }[] = [
   { value: 'diamond', label: 'Decision', icon: 'pi pi-sort' },
   { value: 'text', label: 'Text annotation', icon: 'pi pi-align-left' },
 ]
-const families = [
-  { heading: 'Azion products', items: iconCatalog.filter((i) => i.family === 'Azion') },
-  { heading: 'Infrastructure', items: iconCatalog.filter((i) => i.family !== 'Azion') },
-]
+const headings: Record<string, string> = { Azion: 'Azion products', General: 'Infrastructure' }
+const families = iconFamilies.map((family) => ({
+  heading: headings[family] || family,
+  items: iconCatalog.filter((i) => i.family === family),
+}))
 function select(_event: MouseEvent | KeyboardEvent, value: string | number) {
   const key = String(value)
   if (key.startsWith('shape:')) emit('shape', key.slice(6) as NodeShape)
@@ -47,6 +48,9 @@ function select(_event: MouseEvent | KeyboardEvent, value: string | number) {
         <CommandMenuItem v-for="icon in family.items" :key="icon.name" :value="icon.name">
           <template #prefix><StudioIcon :name="icon.name" :size="18" /></template>
           {{ iconLabel(icon.name) }}
+          <template v-if="!['Azion', 'General'].includes(icon.family)" #suffix>
+            <span class="text-body-xs text-(--text-muted)">{{ icon.family }}</span>
+          </template>
         </CommandMenuItem>
       </CommandMenuGroup>
     </CommandMenuList>

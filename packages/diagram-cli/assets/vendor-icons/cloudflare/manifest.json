@@ -1,0 +1,1184 @@
+{
+  "vendor": "Cloudflare",
+  "family": "Cloudflare",
+  "prefix": "cf-",
+  "source": {
+    "url": "https://github.com/cloudflare/cloudflare-docs/tree/faba0346727a8b0d8d107ecdb78efd9a5bc5fa6e/src/icons",
+    "release": "cloudflare-docs@faba0346727a8b0d8d107ecdb78efd9a5bc5fa6e (2026-10-02)",
+    "retrievedAt": "2026-10-16"
+  },
+  "license": {
+    "name": "CC BY 4.0 (Cloudflare Developer Documentation content license)",
+    "termsUrl": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
+    "summary": "Cloudflare licenses the content of its developer documentation repository, which includes these product icons, under CC BY 4.0: copying, adapting and redistributing are allowed, including commercially, with attribution and an indication of changes. The README states the licenses grant no rights to Cloudflare names, logos or trademarks, and Cloudflare trademark guidelines forbid modifying its marks, implying affiliation or endorsement, and using its icons in a disparaging manner. Cloudflare publishes no dedicated architecture-diagram icon pack.",
+    "allowsArchitectureDiagrams": true,
+    "allowsRedistributionInOpenSourcePackage": "unclear",
+    "attribution": "Cloudflare product icons from the Cloudflare Developer Documentation (https://github.com/cloudflare/cloudflare-docs), © Cloudflare, Inc., licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: normalized SVG markup. Cloudflare and its product names are trademarks of Cloudflare, Inc."
+  },
+  "icons": [
+    {
+      "name": "cf-1-1-1-1",
+      "label": "1.1.1.1",
+      "category": "Network Services",
+      "keywords": [
+        "dns resolver",
+        "public dns",
+        "warp"
+      ],
+      "file": "cf-1-1-1-1.svg"
+    },
+    {
+      "name": "cf-access",
+      "label": "Access",
+      "category": "Zero Trust",
+      "keywords": [
+        "ztna",
+        "identity",
+        "authentication",
+        "sso"
+      ],
+      "file": "cf-access.svg"
+    },
+    {
+      "name": "cf-aegis",
+      "label": "Aegis",
+      "category": "Network Services",
+      "keywords": [
+        "dedicated egress ip",
+        "static ip"
+      ],
+      "file": "cf-aegis.svg"
+    },
+    {
+      "name": "cf-agent-memory",
+      "label": "Agent Memory",
+      "category": "AI",
+      "keywords": [
+        "agents",
+        "memory",
+        "state"
+      ],
+      "file": "cf-agent-memory.svg"
+    },
+    {
+      "name": "cf-agents",
+      "label": "Agents",
+      "category": "AI",
+      "keywords": [
+        "ai agents",
+        "sdk",
+        "stateful"
+      ],
+      "file": "cf-agents.svg"
+    },
+    {
+      "name": "cf-ai",
+      "label": "AI",
+      "category": "AI",
+      "keywords": [
+        "artificial intelligence",
+        "ml"
+      ],
+      "file": "cf-ai.svg"
+    },
+    {
+      "name": "cf-ai-crawl-control",
+      "label": "AI Crawl Control",
+      "category": "Application Security",
+      "keywords": [
+        "bots",
+        "crawlers",
+        "ai scrapers"
+      ],
+      "file": "cf-ai-crawl-control.svg"
+    },
+    {
+      "name": "cf-ai-gateway",
+      "label": "AI Gateway",
+      "category": "AI",
+      "keywords": [
+        "llm proxy",
+        "caching",
+        "rate limiting",
+        "observability"
+      ],
+      "file": "cf-ai-gateway.svg"
+    },
+    {
+      "name": "cf-ai-search",
+      "label": "AI Search",
+      "category": "AI",
+      "keywords": [
+        "rag",
+        "autorag",
+        "retrieval",
+        "search"
+      ],
+      "file": "cf-ai-search.svg"
+    },
+    {
+      "name": "cf-analytics",
+      "label": "Analytics",
+      "category": "Observability",
+      "keywords": [
+        "metrics",
+        "graphql analytics",
+        "dashboards"
+      ],
+      "file": "cf-analytics.svg"
+    },
+    {
+      "name": "cf-api",
+      "label": "API",
+      "category": "Developer Platform",
+      "keywords": [
+        "rest api",
+        "endpoint"
+      ],
+      "file": "cf-api.svg"
+    },
+    {
+      "name": "cf-api-shield",
+      "label": "API Shield",
+      "category": "Application Security",
+      "keywords": [
+        "api security",
+        "schema validation",
+        "mtls",
+        "api gateway"
+      ],
+      "file": "cf-api-shield.svg"
+    },
+    {
+      "name": "cf-argo-smart-routing",
+      "label": "Argo Smart Routing",
+      "category": "Application Performance",
+      "keywords": [
+        "routing",
+        "latency",
+        "acceleration"
+      ],
+      "file": "cf-argo-smart-routing.svg"
+    },
+    {
+      "name": "cf-artifacts",
+      "label": "Artifacts",
+      "category": "Developer Platform",
+      "keywords": [
+        "build artifacts",
+        "storage"
+      ],
+      "file": "cf-artifacts.svg"
+    },
+    {
+      "name": "cf-automatic-platform-optimization",
+      "label": "Automatic Platform Optimization",
+      "category": "Application Performance",
+      "keywords": [
+        "apo",
+        "wordpress",
+        "cache"
+      ],
+      "file": "cf-automatic-platform-optimization.svg"
+    },
+    {
+      "name": "cf-bots",
+      "label": "Bots",
+      "category": "Application Security",
+      "keywords": [
+        "bot management",
+        "bot protection"
+      ],
+      "file": "cf-bots.svg"
+    },
+    {
+      "name": "cf-browser-isolation",
+      "label": "Browser Isolation",
+      "category": "Zero Trust",
+      "keywords": [
+        "rbi",
+        "remote browser"
+      ],
+      "file": "cf-browser-isolation.svg"
+    },
+    {
+      "name": "cf-browser-run",
+      "label": "Browser Run",
+      "category": "Developer Platform",
+      "keywords": [
+        "browser rendering",
+        "headless browser",
+        "puppeteer"
+      ],
+      "file": "cf-browser-run.svg"
+    },
+    {
+      "name": "cf-byoip",
+      "label": "BYOIP",
+      "category": "Network Services",
+      "keywords": [
+        "bring your own ip",
+        "ip prefixes"
+      ],
+      "file": "cf-byoip.svg"
+    },
+    {
+      "name": "cf-cache",
+      "label": "Cache",
+      "category": "Application Performance",
+      "keywords": [
+        "cdn",
+        "edge cache",
+        "content delivery"
+      ],
+      "file": "cf-cache.svg"
+    },
+    {
+      "name": "cf-casb",
+      "label": "CASB",
+      "category": "Zero Trust",
+      "keywords": [
+        "saas security",
+        "cloud access security broker"
+      ],
+      "file": "cf-casb.svg"
+    },
+    {
+      "name": "cf-challenges",
+      "label": "Cloudflare challenges",
+      "category": "Application Security",
+      "keywords": [
+        "captcha",
+        "bot challenge"
+      ],
+      "file": "cf-challenges.svg"
+    },
+    {
+      "name": "cf-china-network",
+      "label": "China Network",
+      "category": "Network Services",
+      "keywords": [
+        "china",
+        "cdn",
+        "jd cloud"
+      ],
+      "file": "cf-china-network.svg"
+    },
+    {
+      "name": "cf-client-ip-geolocation",
+      "label": "Client IP Geolocation",
+      "category": "Network Services",
+      "keywords": [
+        "geoip",
+        "location"
+      ],
+      "file": "cf-client-ip-geolocation.svg"
+    },
+    {
+      "name": "cf-client-side-security",
+      "label": "Client-side security",
+      "category": "Application Security",
+      "keywords": [
+        "page shield",
+        "javascript",
+        "supply chain"
+      ],
+      "file": "cf-client-side-security.svg"
+    },
+    {
+      "name": "cf-constellation",
+      "label": "Constellation",
+      "category": "AI",
+      "keywords": [
+        "inference",
+        "ml models"
+      ],
+      "file": "cf-constellation.svg"
+    },
+    {
+      "name": "cf-containers",
+      "label": "Containers",
+      "category": "Developer Platform",
+      "keywords": [
+        "compute",
+        "docker",
+        "container"
+      ],
+      "file": "cf-containers.svg"
+    },
+    {
+      "name": "cf-d1",
+      "label": "D1",
+      "category": "Developer Platform",
+      "keywords": [
+        "sql database",
+        "sqlite",
+        "database"
+      ],
+      "file": "cf-d1.svg"
+    },
+    {
+      "name": "cf-data-localization",
+      "label": "Data Localization",
+      "category": "Network Services",
+      "keywords": [
+        "data residency",
+        "compliance",
+        "regional services"
+      ],
+      "file": "cf-data-localization.svg"
+    },
+    {
+      "name": "cf-data-loss-prevention",
+      "label": "Data Loss Prevention",
+      "category": "Zero Trust",
+      "keywords": [
+        "dlp",
+        "data protection"
+      ],
+      "file": "cf-data-loss-prevention.svg"
+    },
+    {
+      "name": "cf-ddos-protection",
+      "label": "DDoS Protection",
+      "category": "Application Security",
+      "keywords": [
+        "ddos",
+        "mitigation",
+        "attack"
+      ],
+      "file": "cf-ddos-protection.svg"
+    },
+    {
+      "name": "cf-dex",
+      "label": "Digital Experience Monitoring",
+      "category": "Zero Trust",
+      "keywords": [
+        "dex",
+        "monitoring",
+        "endpoint"
+      ],
+      "file": "cf-dex.svg"
+    },
+    {
+      "name": "cf-dmarc-management",
+      "label": "DMARC Management",
+      "category": "Email",
+      "keywords": [
+        "dmarc",
+        "email authentication"
+      ],
+      "file": "cf-dmarc-management.svg"
+    },
+    {
+      "name": "cf-dns",
+      "label": "DNS",
+      "category": "Network Services",
+      "keywords": [
+        "authoritative dns",
+        "domain",
+        "name server"
+      ],
+      "file": "cf-dns.svg"
+    },
+    {
+      "name": "cf-durable-objects",
+      "label": "Durable Objects",
+      "category": "Developer Platform",
+      "keywords": [
+        "stateful",
+        "coordination",
+        "websocket",
+        "storage"
+      ],
+      "file": "cf-durable-objects.svg"
+    },
+    {
+      "name": "cf-dynamic-workers",
+      "label": "Dynamic Workers",
+      "category": "Developer Platform",
+      "keywords": [
+        "serverless",
+        "sandbox",
+        "code execution"
+      ],
+      "file": "cf-dynamic-workers.svg"
+    },
+    {
+      "name": "cf-email-routing",
+      "label": "Email Routing",
+      "category": "Email",
+      "keywords": [
+        "email forwarding",
+        "mx"
+      ],
+      "file": "cf-email-routing.svg"
+    },
+    {
+      "name": "cf-email-security",
+      "label": "Email security",
+      "category": "Email",
+      "keywords": [
+        "phishing",
+        "email protection"
+      ],
+      "file": "cf-email-security.svg"
+    },
+    {
+      "name": "cf-email-service",
+      "label": "Email Service",
+      "category": "Email",
+      "keywords": [
+        "send email",
+        "transactional email"
+      ],
+      "file": "cf-email-service.svg"
+    },
+    {
+      "name": "cf-firewall",
+      "label": "Firewall",
+      "category": "Application Security",
+      "keywords": [
+        "firewall rules",
+        "security rules"
+      ],
+      "file": "cf-firewall.svg"
+    },
+    {
+      "name": "cf-flagship",
+      "label": "Flagship",
+      "category": "Developer Platform",
+      "keywords": [
+        "feature flags"
+      ],
+      "file": "cf-flagship.svg"
+    },
+    {
+      "name": "cf-for-platforms",
+      "label": "Cloudflare for Platforms",
+      "category": "Developer Platform",
+      "keywords": [
+        "saas",
+        "multi-tenant",
+        "workers for platforms",
+        "custom hostnames"
+      ],
+      "file": "cf-for-platforms.svg"
+    },
+    {
+      "name": "cf-gateway",
+      "label": "Gateway",
+      "category": "Zero Trust",
+      "keywords": [
+        "swg",
+        "secure web gateway",
+        "dns filtering"
+      ],
+      "file": "cf-gateway.svg"
+    },
+    {
+      "name": "cf-google-tag-gateway",
+      "label": "Google tag gateway",
+      "category": "Application Performance",
+      "keywords": [
+        "tag management",
+        "analytics"
+      ],
+      "file": "cf-google-tag-gateway.svg"
+    },
+    {
+      "name": "cf-health-checks",
+      "label": "Health Checks",
+      "category": "Network Services",
+      "keywords": [
+        "monitoring",
+        "origin health"
+      ],
+      "file": "cf-health-checks.svg"
+    },
+    {
+      "name": "cf-hyperdrive",
+      "label": "Hyperdrive",
+      "category": "Developer Platform",
+      "keywords": [
+        "database connection pooling",
+        "postgres",
+        "mysql",
+        "query cache"
+      ],
+      "file": "cf-hyperdrive.svg"
+    },
+    {
+      "name": "cf-images",
+      "label": "Images",
+      "category": "Media",
+      "keywords": [
+        "image optimization",
+        "resizing",
+        "transformations"
+      ],
+      "file": "cf-images.svg"
+    },
+    {
+      "name": "cf-key-transparency",
+      "label": "Key Transparency",
+      "category": "Network Services",
+      "keywords": [
+        "auditor",
+        "end-to-end encryption"
+      ],
+      "file": "cf-key-transparency.svg"
+    },
+    {
+      "name": "cf-kv",
+      "label": "KV",
+      "category": "Developer Platform",
+      "keywords": [
+        "key-value",
+        "storage",
+        "database"
+      ],
+      "file": "cf-kv.svg"
+    },
+    {
+      "name": "cf-load-balancing",
+      "label": "Load Balancing",
+      "category": "Application Performance",
+      "keywords": [
+        "load balancer",
+        "failover",
+        "traffic steering"
+      ],
+      "file": "cf-load-balancing.svg"
+    },
+    {
+      "name": "cf-log-explorer",
+      "label": "Log Explorer",
+      "category": "Observability",
+      "keywords": [
+        "logs",
+        "siem",
+        "search"
+      ],
+      "file": "cf-log-explorer.svg"
+    },
+    {
+      "name": "cf-logs",
+      "label": "Logs",
+      "category": "Observability",
+      "keywords": [
+        "logpush",
+        "log streaming"
+      ],
+      "file": "cf-logs.svg"
+    },
+    {
+      "name": "cf-magic-transit",
+      "label": "Magic Transit",
+      "category": "Network Services",
+      "keywords": [
+        "network ddos",
+        "bgp",
+        "ip transit"
+      ],
+      "file": "cf-magic-transit.svg"
+    },
+    {
+      "name": "cf-mesh",
+      "label": "Cloudflare Mesh",
+      "category": "Zero Trust",
+      "keywords": [
+        "mesh network",
+        "private networking"
+      ],
+      "file": "cf-mesh.svg"
+    },
+    {
+      "name": "cf-monetization-gateway",
+      "label": "Monetization Gateway",
+      "category": "Application Security",
+      "keywords": [
+        "pay per crawl",
+        "payments"
+      ],
+      "file": "cf-monetization-gateway.svg"
+    },
+    {
+      "name": "cf-moq",
+      "label": "MoQ",
+      "category": "Media",
+      "keywords": [
+        "media over quic",
+        "live streaming",
+        "realtime"
+      ],
+      "file": "cf-moq.svg"
+    },
+    {
+      "name": "cf-multi-cloud-networking",
+      "label": "Multi-Cloud Networking",
+      "category": "Network Services",
+      "keywords": [
+        "multicloud",
+        "vpc",
+        "interconnect"
+      ],
+      "file": "cf-multi-cloud-networking.svg"
+    },
+    {
+      "name": "cf-network",
+      "label": "Network",
+      "category": "Network Services",
+      "keywords": [
+        "global network",
+        "internet",
+        "edge"
+      ],
+      "file": "cf-network.svg"
+    },
+    {
+      "name": "cf-network-error-logging",
+      "label": "Network Error Logging",
+      "category": "Observability",
+      "keywords": [
+        "nel",
+        "errors"
+      ],
+      "file": "cf-network-error-logging.svg"
+    },
+    {
+      "name": "cf-network-firewall",
+      "label": "Cloudflare Network Firewall",
+      "category": "Network Services",
+      "keywords": [
+        "magic firewall",
+        "fwaas",
+        "firewall"
+      ],
+      "file": "cf-network-firewall.svg"
+    },
+    {
+      "name": "cf-network-flow",
+      "label": "Network Flow",
+      "category": "Observability",
+      "keywords": [
+        "netflow",
+        "sflow",
+        "traffic analytics"
+      ],
+      "file": "cf-network-flow.svg"
+    },
+    {
+      "name": "cf-network-interconnect",
+      "label": "Network Interconnect",
+      "category": "Network Services",
+      "keywords": [
+        "cni",
+        "private interconnect",
+        "peering"
+      ],
+      "file": "cf-network-interconnect.svg"
+    },
+    {
+      "name": "cf-one",
+      "label": "Cloudflare One",
+      "category": "Zero Trust",
+      "keywords": [
+        "sase",
+        "zero trust platform"
+      ],
+      "file": "cf-one.svg"
+    },
+    {
+      "name": "cf-pages",
+      "label": "Pages",
+      "category": "Developer Platform",
+      "keywords": [
+        "static site",
+        "jamstack",
+        "hosting"
+      ],
+      "file": "cf-pages.svg"
+    },
+    {
+      "name": "cf-pipelines",
+      "label": "Pipelines",
+      "category": "Developer Platform",
+      "keywords": [
+        "streaming ingestion",
+        "events",
+        "etl"
+      ],
+      "file": "cf-pipelines.svg"
+    },
+    {
+      "name": "cf-privacy-gateway",
+      "label": "Privacy Gateway",
+      "category": "Network Services",
+      "keywords": [
+        "ohttp",
+        "privacy"
+      ],
+      "file": "cf-privacy-gateway.svg"
+    },
+    {
+      "name": "cf-privacy-pass",
+      "label": "Privacy Pass",
+      "category": "Application Security",
+      "keywords": [
+        "tokens",
+        "privacy"
+      ],
+      "file": "cf-privacy-pass.svg"
+    },
+    {
+      "name": "cf-privacy-proxy",
+      "label": "Privacy Proxy",
+      "category": "Network Services",
+      "keywords": [
+        "masque",
+        "proxy",
+        "privacy"
+      ],
+      "file": "cf-privacy-proxy.svg"
+    },
+    {
+      "name": "cf-pub-sub",
+      "label": "Pub/Sub",
+      "category": "Developer Platform",
+      "keywords": [
+        "mqtt",
+        "messaging",
+        "events"
+      ],
+      "file": "cf-pub-sub.svg"
+    },
+    {
+      "name": "cf-queues",
+      "label": "Queues",
+      "category": "Developer Platform",
+      "keywords": [
+        "message queue",
+        "async",
+        "events"
+      ],
+      "file": "cf-queues.svg"
+    },
+    {
+      "name": "cf-r2",
+      "label": "R2",
+      "category": "Developer Platform",
+      "keywords": [
+        "object storage",
+        "s3",
+        "bucket"
+      ],
+      "file": "cf-r2.svg"
+    },
+    {
+      "name": "cf-r2-data-catalog",
+      "label": "R2 Data Catalog",
+      "category": "Developer Platform",
+      "keywords": [
+        "apache iceberg",
+        "data lake",
+        "catalog"
+      ],
+      "file": "cf-r2-data-catalog.svg"
+    },
+    {
+      "name": "cf-r2-sql",
+      "label": "R2 SQL",
+      "category": "Developer Platform",
+      "keywords": [
+        "query",
+        "data lake",
+        "analytics"
+      ],
+      "file": "cf-r2-sql.svg"
+    },
+    {
+      "name": "cf-radar",
+      "label": "Radar",
+      "category": "Observability",
+      "keywords": [
+        "internet trends",
+        "insights"
+      ],
+      "file": "cf-radar.svg"
+    },
+    {
+      "name": "cf-randomness-beacon",
+      "label": "Randomness Beacon",
+      "category": "Network Services",
+      "keywords": [
+        "drand",
+        "randomness"
+      ],
+      "file": "cf-randomness-beacon.svg"
+    },
+    {
+      "name": "cf-realtime",
+      "label": "Realtime",
+      "category": "Media",
+      "keywords": [
+        "webrtc",
+        "video",
+        "audio"
+      ],
+      "file": "cf-realtime.svg"
+    },
+    {
+      "name": "cf-realtime-kit",
+      "label": "RealtimeKit",
+      "category": "Media",
+      "keywords": [
+        "video sdk",
+        "webrtc",
+        "calls"
+      ],
+      "file": "cf-realtime-kit.svg"
+    },
+    {
+      "name": "cf-realtime-sfu",
+      "label": "Realtime SFU",
+      "category": "Media",
+      "keywords": [
+        "webrtc",
+        "sfu",
+        "calls"
+      ],
+      "file": "cf-realtime-sfu.svg"
+    },
+    {
+      "name": "cf-realtime-turn",
+      "label": "TURN Service",
+      "category": "Media",
+      "keywords": [
+        "turn",
+        "webrtc",
+        "nat traversal"
+      ],
+      "file": "cf-realtime-turn.svg"
+    },
+    {
+      "name": "cf-registrar",
+      "label": "Registrar",
+      "category": "Network Services",
+      "keywords": [
+        "domain registration",
+        "domains"
+      ],
+      "file": "cf-registrar.svg"
+    },
+    {
+      "name": "cf-rules",
+      "label": "Rules",
+      "category": "Application Performance",
+      "keywords": [
+        "redirects",
+        "transform rules",
+        "origin rules"
+      ],
+      "file": "cf-rules.svg"
+    },
+    {
+      "name": "cf-ruleset-engine",
+      "label": "Ruleset Engine",
+      "category": "Application Security",
+      "keywords": [
+        "rules language",
+        "expressions"
+      ],
+      "file": "cf-ruleset-engine.svg"
+    },
+    {
+      "name": "cf-sandbox",
+      "label": "Sandbox SDK",
+      "category": "Developer Platform",
+      "keywords": [
+        "code execution",
+        "isolated",
+        "containers"
+      ],
+      "file": "cf-sandbox.svg"
+    },
+    {
+      "name": "cf-secrets-store",
+      "label": "Secrets Store",
+      "category": "Developer Platform",
+      "keywords": [
+        "secrets",
+        "credentials",
+        "vault"
+      ],
+      "file": "cf-secrets-store.svg"
+    },
+    {
+      "name": "cf-security",
+      "label": "Security",
+      "category": "Application Security",
+      "keywords": [
+        "protection",
+        "shield"
+      ],
+      "file": "cf-security.svg"
+    },
+    {
+      "name": "cf-security-center",
+      "label": "Security Center",
+      "category": "Application Security",
+      "keywords": [
+        "attack surface",
+        "insights"
+      ],
+      "file": "cf-security-center.svg"
+    },
+    {
+      "name": "cf-smart-shield",
+      "label": "Smart Shield",
+      "category": "Application Performance",
+      "keywords": [
+        "origin shield",
+        "tiered cache",
+        "origin protection"
+      ],
+      "file": "cf-smart-shield.svg"
+    },
+    {
+      "name": "cf-spectrum",
+      "label": "Spectrum",
+      "category": "Network Services",
+      "keywords": [
+        "tcp",
+        "udp",
+        "layer 4 proxy"
+      ],
+      "file": "cf-spectrum.svg"
+    },
+    {
+      "name": "cf-speed",
+      "label": "Speed",
+      "category": "Application Performance",
+      "keywords": [
+        "performance",
+        "optimization"
+      ],
+      "file": "cf-speed.svg"
+    },
+    {
+      "name": "cf-ssl",
+      "label": "SSL/TLS",
+      "category": "Application Security",
+      "keywords": [
+        "certificates",
+        "tls",
+        "https",
+        "encryption"
+      ],
+      "file": "cf-ssl.svg"
+    },
+    {
+      "name": "cf-stream",
+      "label": "Stream",
+      "category": "Media",
+      "keywords": [
+        "video",
+        "live streaming",
+        "vod"
+      ],
+      "file": "cf-stream.svg"
+    },
+    {
+      "name": "cf-time-services",
+      "label": "Time Services",
+      "category": "Network Services",
+      "keywords": [
+        "ntp",
+        "roughtime"
+      ],
+      "file": "cf-time-services.svg"
+    },
+    {
+      "name": "cf-tunnel",
+      "label": "Cloudflare Tunnel",
+      "category": "Zero Trust",
+      "keywords": [
+        "cloudflared",
+        "origin connector",
+        "argo tunnel"
+      ],
+      "file": "cf-tunnel.svg"
+    },
+    {
+      "name": "cf-tunnel-sase",
+      "label": "Cloudflare Tunnel (SASE)",
+      "category": "Zero Trust",
+      "keywords": [
+        "tunnel",
+        "private network",
+        "connector"
+      ],
+      "file": "cf-tunnel-sase.svg"
+    },
+    {
+      "name": "cf-turnstile",
+      "label": "Turnstile",
+      "category": "Application Security",
+      "keywords": [
+        "captcha",
+        "bot detection"
+      ],
+      "file": "cf-turnstile.svg"
+    },
+    {
+      "name": "cf-vectorize",
+      "label": "Vectorize",
+      "category": "AI",
+      "keywords": [
+        "vector database",
+        "embeddings",
+        "rag"
+      ],
+      "file": "cf-vectorize.svg"
+    },
+    {
+      "name": "cf-waf",
+      "label": "WAF",
+      "category": "Application Security",
+      "keywords": [
+        "web application firewall",
+        "owasp",
+        "rate limiting"
+      ],
+      "file": "cf-waf.svg"
+    },
+    {
+      "name": "cf-waiting-room",
+      "label": "Waiting Room",
+      "category": "Application Performance",
+      "keywords": [
+        "queue",
+        "traffic spikes"
+      ],
+      "file": "cf-waiting-room.svg"
+    },
+    {
+      "name": "cf-wan",
+      "label": "Cloudflare WAN",
+      "category": "Network Services",
+      "keywords": [
+        "magic wan",
+        "sd-wan",
+        "wan"
+      ],
+      "file": "cf-wan.svg"
+    },
+    {
+      "name": "cf-warp-client",
+      "label": "WARP client",
+      "category": "Zero Trust",
+      "keywords": [
+        "device client",
+        "endpoint",
+        "agent"
+      ],
+      "file": "cf-warp-client.svg"
+    },
+    {
+      "name": "cf-web-analytics",
+      "label": "Web Analytics",
+      "category": "Observability",
+      "keywords": [
+        "rum",
+        "page views",
+        "analytics"
+      ],
+      "file": "cf-web-analytics.svg"
+    },
+    {
+      "name": "cf-web-search",
+      "label": "Web Search",
+      "category": "AI",
+      "keywords": [
+        "search",
+        "agents"
+      ],
+      "file": "cf-web-search.svg"
+    },
+    {
+      "name": "cf-web3",
+      "label": "Web3",
+      "category": "Network Services",
+      "keywords": [
+        "ipfs",
+        "ethereum",
+        "gateway"
+      ],
+      "file": "cf-web3.svg"
+    },
+    {
+      "name": "cf-workers",
+      "label": "Workers",
+      "category": "Developer Platform",
+      "keywords": [
+        "serverless",
+        "edge functions",
+        "compute"
+      ],
+      "file": "cf-workers.svg"
+    },
+    {
+      "name": "cf-workers-ai",
+      "label": "Workers AI",
+      "category": "AI",
+      "keywords": [
+        "inference",
+        "llm",
+        "gpu",
+        "serverless ai"
+      ],
+      "file": "cf-workers-ai.svg"
+    },
+    {
+      "name": "cf-workers-vpc",
+      "label": "Workers VPC",
+      "category": "Developer Platform",
+      "keywords": [
+        "private network",
+        "vpc"
+      ],
+      "file": "cf-workers-vpc.svg"
+    },
+    {
+      "name": "cf-workflows",
+      "label": "Workflows",
+      "category": "Developer Platform",
+      "keywords": [
+        "durable execution",
+        "orchestration"
+      ],
+      "file": "cf-workflows.svg"
+    },
+    {
+      "name": "cf-zaraz",
+      "label": "Zaraz",
+      "category": "Application Performance",
+      "keywords": [
+        "third-party tools",
+        "tag manager"
+      ],
+      "file": "cf-zaraz.svg"
+    },
+    {
+      "name": "cf-zero-trust-networks",
+      "label": "Zero Trust networks",
+      "category": "Zero Trust",
+      "keywords": [
+        "private networks",
+        "ztna"
+      ],
+      "file": "cf-zero-trust-networks.svg"
+    }
+  ]
+}

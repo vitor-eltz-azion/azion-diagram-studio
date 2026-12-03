@@ -1,0 +1,1271 @@
+{
+  "vendor": "Google Cloud",
+  "family": "GCP",
+  "prefix": "gcp-",
+  "source": {
+    "url": "https://cloud.google.com/icons",
+    "downloads": [
+      "https://services.google.com/fh/files/misc/core-products-icons.zip",
+      "https://services.google.com/fh/files/misc/category-icons.zip",
+      "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip"
+    ],
+    "release": "2025 product icon system (core product + category ZIPs dated 2025-08-21); legacy console icons ZIP dated 2021-10",
+    "retrievedAt": "2026-10-16"
+  },
+  "license": {
+    "name": "Google Cloud product icons (no standalone license; governed by Google Brand Features / trademark guidelines)",
+    "termsUrl": "https://partnermarketinghub.withgoogle.com/brands/google/trademarks-and-terms/trademark-guidelines-for-proper-usage/",
+    "summary": "Google publishes these icons on cloud.google.com/icons as the official library for Google Cloud product icons \"for your diagrams, technical documentation, and more\"; the downloads ship no license file. Google trademark guidelines require Google-approved artwork, forbid removing, distorting or altering any element of a Google Brand Feature, and forbid uses implying affiliation, sponsorship or endorsement by Google. Redistribution of the icon files themselves is not addressed.",
+    "allowsArchitectureDiagrams": true,
+    "allowsRedistributionInOpenSourcePackage": "unclear",
+    "attribution": "Google Cloud and related product names and icons are trademarks of Google LLC."
+  },
+  "icons": [
+    {
+      "name": "gcp-access-context-manager",
+      "label": "Access Context Manager",
+      "category": "Security",
+      "keywords": [
+        "zero trust",
+        "policy"
+      ],
+      "file": "gcp-access-context-manager.svg"
+    },
+    {
+      "name": "gcp-ai-hypercomputer",
+      "label": "AI Hypercomputer",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "gpu",
+        "tpu",
+        "training",
+        "inference"
+      ],
+      "file": "gcp-ai-hypercomputer.svg"
+    },
+    {
+      "name": "gcp-alloydb",
+      "label": "AlloyDB",
+      "category": "Databases",
+      "keywords": [
+        "postgresql",
+        "sql",
+        "database",
+        "vector"
+      ],
+      "file": "gcp-alloydb.svg"
+    },
+    {
+      "name": "gcp-anthos",
+      "label": "Anthos",
+      "category": "Hybrid and Multicloud",
+      "keywords": [
+        "kubernetes",
+        "hybrid",
+        "multicloud"
+      ],
+      "file": "gcp-anthos.svg"
+    },
+    {
+      "name": "gcp-api",
+      "label": "API",
+      "category": "General",
+      "keywords": [
+        "api"
+      ],
+      "file": "gcp-api.svg"
+    },
+    {
+      "name": "gcp-api-gateway",
+      "label": "API Gateway",
+      "category": "API Management",
+      "keywords": [
+        "api gateway",
+        "api"
+      ],
+      "file": "gcp-api-gateway.svg"
+    },
+    {
+      "name": "gcp-apigee",
+      "label": "Apigee",
+      "category": "API Management",
+      "keywords": [
+        "api gateway",
+        "api management",
+        "proxy"
+      ],
+      "file": "gcp-apigee.svg"
+    },
+    {
+      "name": "gcp-app-engine",
+      "label": "App Engine",
+      "category": "Serverless",
+      "keywords": [
+        "paas",
+        "web app"
+      ],
+      "file": "gcp-app-engine.svg"
+    },
+    {
+      "name": "gcp-artifact-registry",
+      "label": "Artifact Registry",
+      "category": "Developer Tools",
+      "keywords": [
+        "registry",
+        "containers",
+        "images"
+      ],
+      "file": "gcp-artifact-registry.svg"
+    },
+    {
+      "name": "gcp-bare-metal-solution",
+      "label": "Bare Metal Solution",
+      "category": "Compute",
+      "keywords": [
+        "bare metal",
+        "server"
+      ],
+      "file": "gcp-bare-metal-solution.svg"
+    },
+    {
+      "name": "gcp-batch",
+      "label": "Batch",
+      "category": "Compute",
+      "keywords": [
+        "batch jobs"
+      ],
+      "file": "gcp-batch.svg"
+    },
+    {
+      "name": "gcp-beyondcorp",
+      "label": "BeyondCorp",
+      "category": "Security",
+      "keywords": [
+        "zero trust"
+      ],
+      "file": "gcp-beyondcorp.svg"
+    },
+    {
+      "name": "gcp-bigquery",
+      "label": "BigQuery",
+      "category": "Data Analytics",
+      "keywords": [
+        "data warehouse",
+        "analytics",
+        "sql"
+      ],
+      "file": "gcp-bigquery.svg"
+    },
+    {
+      "name": "gcp-bigtable",
+      "label": "Bigtable",
+      "category": "Databases",
+      "keywords": [
+        "nosql",
+        "wide column",
+        "kv"
+      ],
+      "file": "gcp-bigtable.svg"
+    },
+    {
+      "name": "gcp-binary-authorization",
+      "label": "Binary Authorization",
+      "category": "Security",
+      "keywords": [
+        "supply chain",
+        "containers"
+      ],
+      "file": "gcp-binary-authorization.svg"
+    },
+    {
+      "name": "gcp-category-agents",
+      "label": "Agents",
+      "category": "Category",
+      "keywords": [
+        "ai agents",
+        "llm"
+      ],
+      "file": "gcp-category-agents.svg"
+    },
+    {
+      "name": "gcp-category-ai-machine-learning",
+      "label": "AI and Machine Learning",
+      "category": "Category",
+      "keywords": [
+        "ai",
+        "ml"
+      ],
+      "file": "gcp-category-ai-machine-learning.svg"
+    },
+    {
+      "name": "gcp-category-compute",
+      "label": "Compute",
+      "category": "Category",
+      "keywords": [
+        "compute",
+        "vm"
+      ],
+      "file": "gcp-category-compute.svg"
+    },
+    {
+      "name": "gcp-category-containers",
+      "label": "Containers",
+      "category": "Category",
+      "keywords": [
+        "containers",
+        "kubernetes"
+      ],
+      "file": "gcp-category-containers.svg"
+    },
+    {
+      "name": "gcp-category-data-analytics",
+      "label": "Data Analytics",
+      "category": "Category",
+      "keywords": [
+        "analytics",
+        "data"
+      ],
+      "file": "gcp-category-data-analytics.svg"
+    },
+    {
+      "name": "gcp-category-databases",
+      "label": "Databases",
+      "category": "Category",
+      "keywords": [
+        "database",
+        "sql",
+        "nosql"
+      ],
+      "file": "gcp-category-databases.svg"
+    },
+    {
+      "name": "gcp-category-developer-tools",
+      "label": "Developer Tools",
+      "category": "Category",
+      "keywords": [
+        "devtools",
+        "ci"
+      ],
+      "file": "gcp-category-developer-tools.svg"
+    },
+    {
+      "name": "gcp-category-devops",
+      "label": "DevOps",
+      "category": "Category",
+      "keywords": [
+        "ci",
+        "cd",
+        "devops"
+      ],
+      "file": "gcp-category-devops.svg"
+    },
+    {
+      "name": "gcp-category-hybrid-multicloud",
+      "label": "Hybrid and Multicloud",
+      "category": "Category",
+      "keywords": [
+        "hybrid",
+        "multicloud"
+      ],
+      "file": "gcp-category-hybrid-multicloud.svg"
+    },
+    {
+      "name": "gcp-category-integration-services",
+      "label": "Integration Services",
+      "category": "Category",
+      "keywords": [
+        "integration",
+        "events",
+        "messaging"
+      ],
+      "file": "gcp-category-integration-services.svg"
+    },
+    {
+      "name": "gcp-category-management-tools",
+      "label": "Management Tools",
+      "category": "Category",
+      "keywords": [
+        "management",
+        "console"
+      ],
+      "file": "gcp-category-management-tools.svg"
+    },
+    {
+      "name": "gcp-category-media-services",
+      "label": "Media Services",
+      "category": "Category",
+      "keywords": [
+        "media",
+        "video",
+        "streaming"
+      ],
+      "file": "gcp-category-media-services.svg"
+    },
+    {
+      "name": "gcp-category-migration",
+      "label": "Migration",
+      "category": "Category",
+      "keywords": [
+        "migration"
+      ],
+      "file": "gcp-category-migration.svg"
+    },
+    {
+      "name": "gcp-category-networking",
+      "label": "Networking",
+      "category": "Category",
+      "keywords": [
+        "network",
+        "vpc"
+      ],
+      "file": "gcp-category-networking.svg"
+    },
+    {
+      "name": "gcp-category-observability",
+      "label": "Observability",
+      "category": "Category",
+      "keywords": [
+        "monitoring",
+        "logs",
+        "metrics"
+      ],
+      "file": "gcp-category-observability.svg"
+    },
+    {
+      "name": "gcp-category-operations",
+      "label": "Operations",
+      "category": "Category",
+      "keywords": [
+        "operations",
+        "ops"
+      ],
+      "file": "gcp-category-operations.svg"
+    },
+    {
+      "name": "gcp-category-security-identity",
+      "label": "Security and Identity",
+      "category": "Category",
+      "keywords": [
+        "security",
+        "iam"
+      ],
+      "file": "gcp-category-security-identity.svg"
+    },
+    {
+      "name": "gcp-category-serverless-computing",
+      "label": "Serverless Computing",
+      "category": "Category",
+      "keywords": [
+        "serverless",
+        "functions"
+      ],
+      "file": "gcp-category-serverless-computing.svg"
+    },
+    {
+      "name": "gcp-category-storage",
+      "label": "Storage",
+      "category": "Category",
+      "keywords": [
+        "storage"
+      ],
+      "file": "gcp-category-storage.svg"
+    },
+    {
+      "name": "gcp-category-web-mobile",
+      "label": "Web and Mobile",
+      "category": "Category",
+      "keywords": [
+        "web",
+        "mobile",
+        "client",
+        "app"
+      ],
+      "file": "gcp-category-web-mobile.svg"
+    },
+    {
+      "name": "gcp-certificate-authority-service",
+      "label": "Certificate Authority Service",
+      "category": "Security",
+      "keywords": [
+        "pki",
+        "ca",
+        "certificates"
+      ],
+      "file": "gcp-certificate-authority-service.svg"
+    },
+    {
+      "name": "gcp-certificate-manager",
+      "label": "Certificate Manager",
+      "category": "Security",
+      "keywords": [
+        "tls",
+        "ssl",
+        "certificates"
+      ],
+      "file": "gcp-certificate-manager.svg"
+    },
+    {
+      "name": "gcp-cloud-apis",
+      "label": "Cloud APIs",
+      "category": "General",
+      "keywords": [
+        "apis"
+      ],
+      "file": "gcp-cloud-apis.svg"
+    },
+    {
+      "name": "gcp-cloud-armor",
+      "label": "Cloud Armor",
+      "category": "Security",
+      "keywords": [
+        "waf",
+        "ddos",
+        "bot protection"
+      ],
+      "file": "gcp-cloud-armor.svg"
+    },
+    {
+      "name": "gcp-cloud-audit-logs",
+      "label": "Cloud Audit Logs",
+      "category": "Observability",
+      "keywords": [
+        "audit",
+        "logs"
+      ],
+      "file": "gcp-cloud-audit-logs.svg"
+    },
+    {
+      "name": "gcp-cloud-build",
+      "label": "Cloud Build",
+      "category": "Developer Tools",
+      "keywords": [
+        "ci",
+        "build"
+      ],
+      "file": "gcp-cloud-build.svg"
+    },
+    {
+      "name": "gcp-cloud-cdn",
+      "label": "Cloud CDN",
+      "category": "Networking",
+      "keywords": [
+        "cdn",
+        "edge",
+        "cache"
+      ],
+      "file": "gcp-cloud-cdn.svg"
+    },
+    {
+      "name": "gcp-cloud-deploy",
+      "label": "Cloud Deploy",
+      "category": "Developer Tools",
+      "keywords": [
+        "cd",
+        "deploy"
+      ],
+      "file": "gcp-cloud-deploy.svg"
+    },
+    {
+      "name": "gcp-cloud-dns",
+      "label": "Cloud DNS",
+      "category": "Networking",
+      "keywords": [
+        "dns",
+        "domain"
+      ],
+      "file": "gcp-cloud-dns.svg"
+    },
+    {
+      "name": "gcp-cloud-domains",
+      "label": "Cloud Domains",
+      "category": "Networking",
+      "keywords": [
+        "domains",
+        "registrar"
+      ],
+      "file": "gcp-cloud-domains.svg"
+    },
+    {
+      "name": "gcp-cloud-endpoints",
+      "label": "Cloud Endpoints",
+      "category": "API Management",
+      "keywords": [
+        "api",
+        "openapi"
+      ],
+      "file": "gcp-cloud-endpoints.svg"
+    },
+    {
+      "name": "gcp-cloud-firewall",
+      "label": "Cloud Firewall",
+      "category": "Networking",
+      "keywords": [
+        "firewall"
+      ],
+      "file": "gcp-cloud-firewall.svg"
+    },
+    {
+      "name": "gcp-cloud-functions",
+      "label": "Cloud Run functions",
+      "category": "Serverless",
+      "keywords": [
+        "functions",
+        "faas",
+        "serverless",
+        "edge functions"
+      ],
+      "file": "gcp-cloud-functions.svg"
+    },
+    {
+      "name": "gcp-cloud-generic",
+      "label": "Google Cloud (generic)",
+      "category": "General",
+      "keywords": [
+        "cloud",
+        "generic"
+      ],
+      "file": "gcp-cloud-generic.svg"
+    },
+    {
+      "name": "gcp-cloud-gpus",
+      "label": "Cloud GPUs",
+      "category": "Compute",
+      "keywords": [
+        "gpu",
+        "ai",
+        "inference"
+      ],
+      "file": "gcp-cloud-gpus.svg"
+    },
+    {
+      "name": "gcp-cloud-hsm",
+      "label": "Cloud HSM",
+      "category": "Security",
+      "keywords": [
+        "hsm",
+        "keys"
+      ],
+      "file": "gcp-cloud-hsm.svg"
+    },
+    {
+      "name": "gcp-cloud-ids",
+      "label": "Cloud IDS",
+      "category": "Security",
+      "keywords": [
+        "ids",
+        "intrusion detection"
+      ],
+      "file": "gcp-cloud-ids.svg"
+    },
+    {
+      "name": "gcp-cloud-interconnect",
+      "label": "Cloud Interconnect",
+      "category": "Networking",
+      "keywords": [
+        "interconnect",
+        "private connectivity"
+      ],
+      "file": "gcp-cloud-interconnect.svg"
+    },
+    {
+      "name": "gcp-cloud-kms",
+      "label": "Cloud KMS",
+      "category": "Security",
+      "keywords": [
+        "kms",
+        "encryption",
+        "keys"
+      ],
+      "file": "gcp-cloud-kms.svg"
+    },
+    {
+      "name": "gcp-cloud-load-balancing",
+      "label": "Cloud Load Balancing",
+      "category": "Networking",
+      "keywords": [
+        "load balancer",
+        "lb",
+        "traffic"
+      ],
+      "file": "gcp-cloud-load-balancing.svg"
+    },
+    {
+      "name": "gcp-cloud-logging",
+      "label": "Cloud Logging",
+      "category": "Observability",
+      "keywords": [
+        "logs",
+        "logging"
+      ],
+      "file": "gcp-cloud-logging.svg"
+    },
+    {
+      "name": "gcp-cloud-monitoring",
+      "label": "Cloud Monitoring",
+      "category": "Observability",
+      "keywords": [
+        "metrics",
+        "monitoring",
+        "alerts"
+      ],
+      "file": "gcp-cloud-monitoring.svg"
+    },
+    {
+      "name": "gcp-cloud-nat",
+      "label": "Cloud NAT",
+      "category": "Networking",
+      "keywords": [
+        "nat",
+        "egress"
+      ],
+      "file": "gcp-cloud-nat.svg"
+    },
+    {
+      "name": "gcp-cloud-network",
+      "label": "Cloud Network",
+      "category": "Networking",
+      "keywords": [
+        "network"
+      ],
+      "file": "gcp-cloud-network.svg"
+    },
+    {
+      "name": "gcp-cloud-operations",
+      "label": "Google Cloud Observability",
+      "category": "Observability",
+      "keywords": [
+        "operations suite",
+        "stackdriver"
+      ],
+      "file": "gcp-cloud-operations.svg"
+    },
+    {
+      "name": "gcp-cloud-profiler",
+      "label": "Cloud Profiler",
+      "category": "Observability",
+      "keywords": [
+        "profiling",
+        "performance"
+      ],
+      "file": "gcp-cloud-profiler.svg"
+    },
+    {
+      "name": "gcp-cloud-router",
+      "label": "Cloud Router",
+      "category": "Networking",
+      "keywords": [
+        "bgp",
+        "router"
+      ],
+      "file": "gcp-cloud-router.svg"
+    },
+    {
+      "name": "gcp-cloud-run",
+      "label": "Cloud Run",
+      "category": "Serverless",
+      "keywords": [
+        "serverless",
+        "containers",
+        "functions"
+      ],
+      "file": "gcp-cloud-run.svg"
+    },
+    {
+      "name": "gcp-cloud-scheduler",
+      "label": "Cloud Scheduler",
+      "category": "Integration Services",
+      "keywords": [
+        "cron",
+        "scheduler"
+      ],
+      "file": "gcp-cloud-scheduler.svg"
+    },
+    {
+      "name": "gcp-cloud-service-mesh",
+      "label": "Cloud Service Mesh",
+      "category": "Networking",
+      "keywords": [
+        "service mesh",
+        "istio"
+      ],
+      "file": "gcp-cloud-service-mesh.svg"
+    },
+    {
+      "name": "gcp-cloud-sql",
+      "label": "Cloud SQL",
+      "category": "Databases",
+      "keywords": [
+        "sql",
+        "mysql",
+        "postgresql",
+        "database"
+      ],
+      "file": "gcp-cloud-sql.svg"
+    },
+    {
+      "name": "gcp-cloud-storage",
+      "label": "Cloud Storage",
+      "category": "Storage",
+      "keywords": [
+        "object storage",
+        "blob",
+        "bucket",
+        "s3"
+      ],
+      "file": "gcp-cloud-storage.svg"
+    },
+    {
+      "name": "gcp-cloud-tasks",
+      "label": "Cloud Tasks",
+      "category": "Integration Services",
+      "keywords": [
+        "queue",
+        "tasks"
+      ],
+      "file": "gcp-cloud-tasks.svg"
+    },
+    {
+      "name": "gcp-cloud-tpu",
+      "label": "Cloud TPU",
+      "category": "Compute",
+      "keywords": [
+        "tpu",
+        "ai",
+        "training"
+      ],
+      "file": "gcp-cloud-tpu.svg"
+    },
+    {
+      "name": "gcp-cloud-trace",
+      "label": "Cloud Trace",
+      "category": "Observability",
+      "keywords": [
+        "tracing",
+        "apm"
+      ],
+      "file": "gcp-cloud-trace.svg"
+    },
+    {
+      "name": "gcp-cloud-translation",
+      "label": "Cloud Translation",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "translation"
+      ],
+      "file": "gcp-cloud-translation.svg"
+    },
+    {
+      "name": "gcp-cloud-vpn",
+      "label": "Cloud VPN",
+      "category": "Networking",
+      "keywords": [
+        "vpn",
+        "ipsec"
+      ],
+      "file": "gcp-cloud-vpn.svg"
+    },
+    {
+      "name": "gcp-compute-engine",
+      "label": "Compute Engine",
+      "category": "Compute",
+      "keywords": [
+        "vm",
+        "virtual machine",
+        "ec2",
+        "server"
+      ],
+      "file": "gcp-compute-engine.svg"
+    },
+    {
+      "name": "gcp-database-migration-service",
+      "label": "Database Migration Service",
+      "category": "Databases",
+      "keywords": [
+        "migration",
+        "database"
+      ],
+      "file": "gcp-database-migration-service.svg"
+    },
+    {
+      "name": "gcp-dataflow",
+      "label": "Dataflow",
+      "category": "Data Analytics",
+      "keywords": [
+        "streaming",
+        "stream processing",
+        "beam"
+      ],
+      "file": "gcp-dataflow.svg"
+    },
+    {
+      "name": "gcp-dataplex",
+      "label": "Dataplex",
+      "category": "Data Analytics",
+      "keywords": [
+        "data governance",
+        "lake"
+      ],
+      "file": "gcp-dataplex.svg"
+    },
+    {
+      "name": "gcp-datastream",
+      "label": "Datastream",
+      "category": "Data Analytics",
+      "keywords": [
+        "cdc",
+        "replication"
+      ],
+      "file": "gcp-datastream.svg"
+    },
+    {
+      "name": "gcp-dialogflow",
+      "label": "Dialogflow",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "chatbot",
+        "conversational ai"
+      ],
+      "file": "gcp-dialogflow.svg"
+    },
+    {
+      "name": "gcp-distributed-cloud",
+      "label": "Google Distributed Cloud",
+      "category": "Hybrid and Multicloud",
+      "keywords": [
+        "edge",
+        "on-premises",
+        "hybrid"
+      ],
+      "file": "gcp-distributed-cloud.svg"
+    },
+    {
+      "name": "gcp-document-ai",
+      "label": "Document AI",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "ocr",
+        "documents"
+      ],
+      "file": "gcp-document-ai.svg"
+    },
+    {
+      "name": "gcp-error-reporting",
+      "label": "Error Reporting",
+      "category": "Observability",
+      "keywords": [
+        "errors"
+      ],
+      "file": "gcp-error-reporting.svg"
+    },
+    {
+      "name": "gcp-eventarc",
+      "label": "Eventarc",
+      "category": "Integration Services",
+      "keywords": [
+        "events",
+        "triggers"
+      ],
+      "file": "gcp-eventarc.svg"
+    },
+    {
+      "name": "gcp-external-ip-addresses",
+      "label": "External IP Addresses",
+      "category": "Networking",
+      "keywords": [
+        "ip",
+        "address"
+      ],
+      "file": "gcp-external-ip-addresses.svg"
+    },
+    {
+      "name": "gcp-filestore",
+      "label": "Filestore",
+      "category": "Storage",
+      "keywords": [
+        "nfs",
+        "file storage"
+      ],
+      "file": "gcp-filestore.svg"
+    },
+    {
+      "name": "gcp-firestore",
+      "label": "Firestore",
+      "category": "Databases",
+      "keywords": [
+        "nosql",
+        "document database"
+      ],
+      "file": "gcp-firestore.svg"
+    },
+    {
+      "name": "gcp-gke",
+      "label": "Google Kubernetes Engine",
+      "category": "Containers",
+      "keywords": [
+        "kubernetes",
+        "k8s",
+        "containers"
+      ],
+      "file": "gcp-gke.svg"
+    },
+    {
+      "name": "gcp-hyperdisk",
+      "label": "Hyperdisk",
+      "category": "Storage",
+      "keywords": [
+        "block storage",
+        "disk",
+        "volume"
+      ],
+      "file": "gcp-hyperdisk.svg"
+    },
+    {
+      "name": "gcp-iam",
+      "label": "Identity and Access Management",
+      "category": "Security",
+      "keywords": [
+        "iam",
+        "permissions",
+        "roles"
+      ],
+      "file": "gcp-iam.svg"
+    },
+    {
+      "name": "gcp-identity-aware-proxy",
+      "label": "Identity-Aware Proxy",
+      "category": "Security",
+      "keywords": [
+        "zero trust",
+        "iap",
+        "access"
+      ],
+      "file": "gcp-identity-aware-proxy.svg"
+    },
+    {
+      "name": "gcp-identity-platform",
+      "label": "Identity Platform",
+      "category": "Security",
+      "keywords": [
+        "auth",
+        "ciam",
+        "login"
+      ],
+      "file": "gcp-identity-platform.svg"
+    },
+    {
+      "name": "gcp-local-ssd",
+      "label": "Local SSD",
+      "category": "Storage",
+      "keywords": [
+        "ssd",
+        "disk"
+      ],
+      "file": "gcp-local-ssd.svg"
+    },
+    {
+      "name": "gcp-looker",
+      "label": "Looker",
+      "category": "Data Analytics",
+      "keywords": [
+        "bi",
+        "dashboards",
+        "analytics"
+      ],
+      "file": "gcp-looker.svg"
+    },
+    {
+      "name": "gcp-mandiant",
+      "label": "Mandiant",
+      "category": "Security",
+      "keywords": [
+        "incident response",
+        "threat intel"
+      ],
+      "file": "gcp-mandiant.svg"
+    },
+    {
+      "name": "gcp-media-cdn",
+      "label": "Media CDN",
+      "category": "Networking",
+      "keywords": [
+        "cdn",
+        "edge",
+        "video",
+        "streaming"
+      ],
+      "file": "gcp-media-cdn.svg"
+    },
+    {
+      "name": "gcp-memorystore",
+      "label": "Memorystore",
+      "category": "Databases",
+      "keywords": [
+        "cache",
+        "redis",
+        "valkey",
+        "memcached",
+        "kv"
+      ],
+      "file": "gcp-memorystore.svg"
+    },
+    {
+      "name": "gcp-natural-language-ai",
+      "label": "Natural Language AI",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "nlp",
+        "text"
+      ],
+      "file": "gcp-natural-language-ai.svg"
+    },
+    {
+      "name": "gcp-network-connectivity-center",
+      "label": "Network Connectivity Center",
+      "category": "Networking",
+      "keywords": [
+        "hub",
+        "connectivity"
+      ],
+      "file": "gcp-network-connectivity-center.svg"
+    },
+    {
+      "name": "gcp-network-security",
+      "label": "Network Security",
+      "category": "Security",
+      "keywords": [
+        "firewall",
+        "network"
+      ],
+      "file": "gcp-network-security.svg"
+    },
+    {
+      "name": "gcp-partner-interconnect",
+      "label": "Partner Interconnect",
+      "category": "Networking",
+      "keywords": [
+        "interconnect",
+        "private connectivity"
+      ],
+      "file": "gcp-partner-interconnect.svg"
+    },
+    {
+      "name": "gcp-persistent-disk",
+      "label": "Persistent Disk",
+      "category": "Storage",
+      "keywords": [
+        "block storage",
+        "disk"
+      ],
+      "file": "gcp-persistent-disk.svg"
+    },
+    {
+      "name": "gcp-premium-network-tier",
+      "label": "Premium Tier",
+      "category": "Networking",
+      "keywords": [
+        "network tier",
+        "backbone"
+      ],
+      "file": "gcp-premium-network-tier.svg"
+    },
+    {
+      "name": "gcp-private-service-connect",
+      "label": "Private Service Connect",
+      "category": "Networking",
+      "keywords": [
+        "private link",
+        "private connectivity"
+      ],
+      "file": "gcp-private-service-connect.svg"
+    },
+    {
+      "name": "gcp-pubsub",
+      "label": "Pub/Sub",
+      "category": "Integration Services",
+      "keywords": [
+        "queue",
+        "messaging",
+        "events",
+        "streams"
+      ],
+      "file": "gcp-pubsub.svg"
+    },
+    {
+      "name": "gcp-secret-manager",
+      "label": "Secret Manager",
+      "category": "Security",
+      "keywords": [
+        "secrets",
+        "credentials"
+      ],
+      "file": "gcp-secret-manager.svg"
+    },
+    {
+      "name": "gcp-security",
+      "label": "Security",
+      "category": "Security",
+      "keywords": [
+        "security"
+      ],
+      "file": "gcp-security.svg"
+    },
+    {
+      "name": "gcp-security-command-center",
+      "label": "Security Command Center",
+      "category": "Security",
+      "keywords": [
+        "posture",
+        "cspm",
+        "threat detection"
+      ],
+      "file": "gcp-security-command-center.svg"
+    },
+    {
+      "name": "gcp-security-operations",
+      "label": "Google Security Operations",
+      "category": "Security",
+      "keywords": [
+        "siem",
+        "soar",
+        "secops",
+        "logs"
+      ],
+      "file": "gcp-security-operations.svg"
+    },
+    {
+      "name": "gcp-sensitive-data-protection",
+      "label": "Sensitive Data Protection",
+      "category": "Security",
+      "keywords": [
+        "dlp",
+        "pii"
+      ],
+      "file": "gcp-sensitive-data-protection.svg"
+    },
+    {
+      "name": "gcp-service-directory",
+      "label": "Service Directory",
+      "category": "Networking",
+      "keywords": [
+        "service discovery"
+      ],
+      "file": "gcp-service-directory.svg"
+    },
+    {
+      "name": "gcp-spanner",
+      "label": "Spanner",
+      "category": "Databases",
+      "keywords": [
+        "sql",
+        "distributed database",
+        "global"
+      ],
+      "file": "gcp-spanner.svg"
+    },
+    {
+      "name": "gcp-speech-to-text",
+      "label": "Speech-to-Text",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "speech",
+        "transcription"
+      ],
+      "file": "gcp-speech-to-text.svg"
+    },
+    {
+      "name": "gcp-text-to-speech",
+      "label": "Text-to-Speech",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "tts",
+        "speech"
+      ],
+      "file": "gcp-text-to-speech.svg"
+    },
+    {
+      "name": "gcp-threat-intelligence",
+      "label": "Google Threat Intelligence",
+      "category": "Security",
+      "keywords": [
+        "threat intel",
+        "security"
+      ],
+      "file": "gcp-threat-intelligence.svg"
+    },
+    {
+      "name": "gcp-traffic-director",
+      "label": "Traffic Director",
+      "category": "Networking",
+      "keywords": [
+        "service mesh",
+        "traffic"
+      ],
+      "file": "gcp-traffic-director.svg"
+    },
+    {
+      "name": "gcp-vertex-ai",
+      "label": "Vertex AI",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "ai",
+        "ml",
+        "llm",
+        "inference",
+        "gemini",
+        "vector search"
+      ],
+      "file": "gcp-vertex-ai.svg"
+    },
+    {
+      "name": "gcp-vision-ai",
+      "label": "Cloud Vision API",
+      "category": "AI and Machine Learning",
+      "keywords": [
+        "vision",
+        "image recognition"
+      ],
+      "file": "gcp-vision-ai.svg"
+    },
+    {
+      "name": "gcp-vpc",
+      "label": "Virtual Private Cloud",
+      "category": "Networking",
+      "keywords": [
+        "vpc",
+        "network",
+        "private network"
+      ],
+      "file": "gcp-vpc.svg"
+    },
+    {
+      "name": "gcp-web-risk",
+      "label": "Web Risk",
+      "category": "Security",
+      "keywords": [
+        "malware",
+        "phishing",
+        "url"
+      ],
+      "file": "gcp-web-risk.svg"
+    },
+    {
+      "name": "gcp-web-security-scanner",
+      "label": "Web Security Scanner",
+      "category": "Security",
+      "keywords": [
+        "vulnerability scanner"
+      ],
+      "file": "gcp-web-security-scanner.svg"
+    },
+    {
+      "name": "gcp-workflows",
+      "label": "Workflows",
+      "category": "Integration Services",
+      "keywords": [
+        "orchestration",
+        "workflow"
+      ],
+      "file": "gcp-workflows.svg"
+    }
+  ]
+}

@@ -10,8 +10,9 @@ node_modules/
 .open-next
 
 packages/*/dist/
+packages/*/skill/
 packages/*/*.tgz
 
 # Nuxt generate symlink and local-only reference material
 /dist
-references/
+/references/

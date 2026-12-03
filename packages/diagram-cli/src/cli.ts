@@ -1,17 +1,19 @@
 #!/usr/bin/env node
 import { parseArgs } from 'node:util'
-import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readFile, writeFile, mkdir, cp, rm, stat } from 'node:fs/promises'
 import { dirname, resolve, extname } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { z } from 'zod'
 import { templates, createDiagram } from './core/templates.js'
-import { iconCatalog, iconLabel } from './core/icons.js'
+import { iconCatalog, iconFamilies, iconLabel, iconSearchText } from './core/icons.js'
 import { parseDiagram, diagramSchema } from './core/schema.js'
 import { autoLayout } from './core/operations.js'
 import { buildPrompt } from './core/diagram.js'
 import { renderSvg, renderHtml, renderPng } from './render.js'
 import type { Diagram } from './core/types.js'
-const help = `Azion Diagram Studio CLI\n\nCommands:\n  templates                              List architecture templates (JSON)\n  icons [--search term] [--family Azion]   Find valid SVG icon names (JSON)\n  schema [--out diagram.schema.json]      Print the JSON schema\n  create --template web-delivery --out diagram.json\n  create --spec input.json --layout --out diagram.json\n  validate --input diagram.json           Validate geometry, IDs, icons, and edges\n  layout --input diagram.json --out arranged.json\n  render --input diagram.json --format svg,html,png --out-dir ./exports\n  prompt --input diagram.json [--out prompt.txt]\n\nOptions:\n  --input - / --spec -    Read JSON from stdin\n  --template blank       Start with an empty canvas\n  --title "My design"     Override a template title\n  --theme dark|light     Override a diagram theme\n  --out FILE             Write one artifact (use - for text stdout)\n  --out-dir DIR          Write multiple rendered formats\n  --scale 1|2|3          PNG resolution, default 2\n  --force                Allow overwriting an existing output file\n  --json                 Wrap prompt output as JSON\n  --help / --version\n\nCreate JSON → edit it → validate → render. Import JSON or exported SVG into the dashboard to continue editing.\n`
+const help = `Azion Diagram Studio CLI\n\nCommands:\n  init [--claude] [--codex] [--force]   Install the azion-diagram agent skill here\n  templates                              List architecture templates (JSON)\n  icons [--search term] [--family AWS]     Find valid SVG icon names (JSON)\n  schema [--out diagram.schema.json]      Print the JSON schema\n  create --template web-delivery --out diagram.json\n  create --spec input.json --layout --out diagram.json\n  validate --input diagram.json           Validate geometry, IDs, icons, and edges\n  layout --input diagram.json --out arranged.json\n  render --input diagram.json --format svg,html,png --out-dir ./exports\n  prompt --input diagram.json [--out prompt.txt]\n\nOptions:\n  --input - / --spec -    Read JSON from stdin\n  --template blank       Start with an empty canvas\n  --title "My design"     Override a template title\n  --theme dark|light     Override a diagram theme\n  --out FILE             Write one artifact (use - for text stdout)\n  --out-dir DIR          Write multiple rendered formats\n  --scale 1|2|3          PNG resolution, default 2\n  --force                Allow overwriting an existing output file\n  --json                 Wrap prompt output as JSON\n  --claude / --codex     init: install only into .claude/skills or .agents/skills\n  --help / --version\n\nCreate JSON → edit it → validate → render. Import JSON or exported SVG into the dashboard to continue editing.\n`
 const allowed: Record<string, string[]> = {
+  init: ['claude', 'codex', 'force'],
   templates: [],
   icons: ['search', 'family'],
   schema: ['out', 'force'],
@@ -62,17 +64,19 @@ async function main() {
       force: { type: 'boolean' },
       layout: { type: 'boolean' },
       json: { type: 'boolean' },
+      claude: { type: 'boolean' },
+      codex: { type: 'boolean' },
     },
   })
   if (values.version) {
-    console.log('0.1.0')
+    console.log('0.2.0')
     return
   }
   if (values.help || !positionals.length) {
     console.log(help)
     return
   }
-  const command = positionals[0] === 'init' ? 'create' : positionals[0]!
+  const command = positionals[0]!
   if (!(command in allowed) || positionals.length > 1)
     throw new Error('Unknown command. Use --help for usage.')
   for (const key of Object.keys(values))
@@ -88,6 +92,40 @@ async function main() {
     await writeFile(resolve(file), data, { flag: values.force ? 'w' : 'wx' })
     emit({ ok: true, path: resolve(file), bytes: Buffer.byteLength(data) })
   }
+  if (command === 'init') {
+    const skill = fileURLToPath(new URL('../skill/', import.meta.url))
+    await stat(resolve(skill, 'SKILL.md')).catch(() => {
+      throw new Error('This build has no bundled skill; reinstall azion-diagram.')
+    })
+    const both = !values.claude && !values.codex
+    const targets = [
+      ...(both || values.claude ? [['claude', '.claude/skills/azion-diagram']] : []),
+      ...(both || values.codex ? [['codex', '.agents/skills/azion-diagram']] : []),
+    ]
+    const installed = []
+    for (const [agent, folder] of targets) {
+      const path = resolve(folder!)
+      const exists = await stat(path).then(
+        () => true,
+        () => false
+      )
+      if (exists && !values.force) {
+        installed.push({ agent, path, status: 'skipped' })
+        continue
+      }
+      await rm(path, { recursive: true, force: true })
+      await cp(skill, path, { recursive: true })
+      installed.push({ agent, path, status: exists ? 'updated' : 'installed' })
+    }
+    emit({
+      ok: true,
+      installed,
+      ...(installed.some((i) => i.status === 'skipped')
+        ? { hint: 'The skill already exists there; add --force to update it.' }
+        : {}),
+    })
+    return
+  }
   if (command === 'templates') {
     emit(
       templates.map((t) => ({
@@ -100,18 +138,16 @@ async function main() {
     return
   }
   if (command === 'icons') {
-    if (values.family && !['Azion', 'General'].includes(values.family))
-      throw new Error('--family must be Azion or General.')
+    if (values.family && !iconFamilies.includes(values.family))
+      throw new Error(`--family must be one of: ${iconFamilies.join(', ')}.`)
     emit(
       iconCatalog
         .filter(
           (i) =>
             (!values.family || i.family === values.family) &&
-            `${i.name} ${iconLabel(i.name)}`
-              .toLowerCase()
-              .includes((values.search || '').toLowerCase())
+            iconSearchText(i).includes((values.search || '').toLowerCase())
         )
-        .map(({ name, family }) => ({ name, label: iconLabel(name), family }))
+        .map(({ name, family, category }) => ({ name, label: iconLabel(name), family, category }))
     )
     return
   }

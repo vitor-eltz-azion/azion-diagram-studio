@@ -1,0 +1,1273 @@
+{
+  "vendor": "Microsoft (Azure)",
+  "family": "Azure",
+  "prefix": "azure-",
+  "source": {
+    "url": "https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V24.zip",
+    "release": "Azure_Public_Service_Icons V24 (July 2026 icon update)",
+    "retrievedAt": "2026-10-16"
+  },
+  "license": {
+    "name": "Azure architecture icons - Icon terms (Microsoft)",
+    "termsUrl": "https://learn.microsoft.com/en-us/azure/architecture/icons/",
+    "summary": "Microsoft permits use of the icons in architectural diagrams, training materials, or documentation, and permits copying, distributing, and displaying them only for that permitted use; all other rights are reserved. Icons must not be cropped, flipped, rotated, distorted, or reshaped, and must not be used to represent a non-Microsoft product or service. Microsoft recommends placing the product name near each icon.",
+    "allowsArchitectureDiagrams": true,
+    "allowsRedistributionInOpenSourcePackage": "unclear",
+    "attribution": ""
+  },
+  "icons": [
+    {
+      "name": "azure-ai-foundry",
+      "label": "Microsoft Foundry",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "ai platform",
+        "llm",
+        "agents"
+      ],
+      "file": "azure-ai-foundry.svg"
+    },
+    {
+      "name": "azure-ai-gateway",
+      "label": "AI Gateway",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "ai gateway",
+        "llm",
+        "api gateway"
+      ],
+      "file": "azure-ai-gateway.svg"
+    },
+    {
+      "name": "azure-ai-search",
+      "label": "Azure AI Search",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "vector search",
+        "search",
+        "rag"
+      ],
+      "file": "azure-ai-search.svg"
+    },
+    {
+      "name": "azure-ai-services",
+      "label": "Azure AI services",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "cognitive services",
+        "ai",
+        "inference"
+      ],
+      "file": "azure-ai-services.svg"
+    },
+    {
+      "name": "azure-alerts",
+      "label": "Alerts",
+      "category": "Observability",
+      "keywords": [
+        "alerting",
+        "monitoring"
+      ],
+      "file": "azure-alerts.svg"
+    },
+    {
+      "name": "azure-api-center",
+      "label": "API Center",
+      "category": "Integration",
+      "keywords": [
+        "api catalog",
+        "api"
+      ],
+      "file": "azure-api-center.svg"
+    },
+    {
+      "name": "azure-api-management",
+      "label": "API Management",
+      "category": "Integration",
+      "keywords": [
+        "api gateway",
+        "apim",
+        "api"
+      ],
+      "file": "azure-api-management.svg"
+    },
+    {
+      "name": "azure-app-configuration",
+      "label": "App Configuration",
+      "category": "Integration",
+      "keywords": [
+        "config",
+        "feature flags",
+        "kv"
+      ],
+      "file": "azure-app-configuration.svg"
+    },
+    {
+      "name": "azure-app-registrations",
+      "label": "App registrations",
+      "category": "Identity",
+      "keywords": [
+        "oauth",
+        "oidc",
+        "identity"
+      ],
+      "file": "azure-app-registrations.svg"
+    },
+    {
+      "name": "azure-app-service",
+      "label": "App Service",
+      "category": "Compute",
+      "keywords": [
+        "web app",
+        "paas",
+        "hosting"
+      ],
+      "file": "azure-app-service.svg"
+    },
+    {
+      "name": "azure-app-service-certificates",
+      "label": "App Service Certificates",
+      "category": "Security",
+      "keywords": [
+        "tls",
+        "ssl",
+        "certificates"
+      ],
+      "file": "azure-app-service-certificates.svg"
+    },
+    {
+      "name": "azure-app-service-plans",
+      "label": "App Service plans",
+      "category": "Compute",
+      "keywords": [
+        "hosting",
+        "plan"
+      ],
+      "file": "azure-app-service-plans.svg"
+    },
+    {
+      "name": "azure-application-gateway",
+      "label": "Application Gateway",
+      "category": "Networking",
+      "keywords": [
+        "load balancer",
+        "l7",
+        "reverse proxy",
+        "waf"
+      ],
+      "file": "azure-application-gateway.svg"
+    },
+    {
+      "name": "azure-application-gateway-for-containers",
+      "label": "Application Gateway for Containers",
+      "category": "Networking",
+      "keywords": [
+        "ingress",
+        "kubernetes",
+        "load balancer"
+      ],
+      "file": "azure-application-gateway-for-containers.svg"
+    },
+    {
+      "name": "azure-application-insights",
+      "label": "Application Insights",
+      "category": "Observability",
+      "keywords": [
+        "apm",
+        "tracing",
+        "telemetry"
+      ],
+      "file": "azure-application-insights.svg"
+    },
+    {
+      "name": "azure-arc",
+      "label": "Azure Arc",
+      "category": "Management",
+      "keywords": [
+        "hybrid",
+        "multicloud"
+      ],
+      "file": "azure-arc.svg"
+    },
+    {
+      "name": "azure-azure-sql",
+      "label": "Azure SQL",
+      "category": "Databases",
+      "keywords": [
+        "sql",
+        "relational"
+      ],
+      "file": "azure-azure-sql.svg"
+    },
+    {
+      "name": "azure-backup-vault",
+      "label": "Backup vault",
+      "category": "Storage",
+      "keywords": [
+        "backup",
+        "recovery"
+      ],
+      "file": "azure-backup-vault.svg"
+    },
+    {
+      "name": "azure-bastion",
+      "label": "Bastion",
+      "category": "Networking",
+      "keywords": [
+        "ssh",
+        "rdp",
+        "jump host"
+      ],
+      "file": "azure-bastion.svg"
+    },
+    {
+      "name": "azure-batch",
+      "label": "Batch",
+      "category": "Compute",
+      "keywords": [
+        "batch",
+        "hpc",
+        "jobs"
+      ],
+      "file": "azure-batch.svg"
+    },
+    {
+      "name": "azure-blob-storage",
+      "label": "Blob Storage",
+      "category": "Storage",
+      "keywords": [
+        "object storage",
+        "blob"
+      ],
+      "file": "azure-blob-storage.svg"
+    },
+    {
+      "name": "azure-browser",
+      "label": "Browser",
+      "category": "Generic",
+      "keywords": [
+        "client",
+        "web",
+        "user agent"
+      ],
+      "file": "azure-browser.svg"
+    },
+    {
+      "name": "azure-cache-redis",
+      "label": "Azure Cache for Redis",
+      "category": "Databases",
+      "keywords": [
+        "cache",
+        "redis",
+        "kv",
+        "in-memory"
+      ],
+      "file": "azure-cache-redis.svg"
+    },
+    {
+      "name": "azure-cdn-profiles",
+      "label": "CDN profiles",
+      "category": "Networking",
+      "keywords": [
+        "cdn",
+        "cache",
+        "edge",
+        "delivery"
+      ],
+      "file": "azure-cdn-profiles.svg"
+    },
+    {
+      "name": "azure-communication-services",
+      "label": "Azure Communication Services",
+      "category": "Integration",
+      "keywords": [
+        "sms",
+        "email",
+        "voice",
+        "chat"
+      ],
+      "file": "azure-communication-services.svg"
+    },
+    {
+      "name": "azure-conditional-access",
+      "label": "Conditional Access",
+      "category": "Security",
+      "keywords": [
+        "zero trust",
+        "access policy"
+      ],
+      "file": "azure-conditional-access.svg"
+    },
+    {
+      "name": "azure-connected-cache",
+      "label": "Connected Cache",
+      "category": "Networking",
+      "keywords": [
+        "cache",
+        "edge",
+        "delivery"
+      ],
+      "file": "azure-connected-cache.svg"
+    },
+    {
+      "name": "azure-container-apps-environments",
+      "label": "Container Apps",
+      "category": "Containers",
+      "keywords": [
+        "containers",
+        "serverless"
+      ],
+      "file": "azure-container-apps-environments.svg"
+    },
+    {
+      "name": "azure-container-instances",
+      "label": "Container Instances",
+      "category": "Containers",
+      "keywords": [
+        "containers",
+        "aci"
+      ],
+      "file": "azure-container-instances.svg"
+    },
+    {
+      "name": "azure-container-registry",
+      "label": "Container Registry",
+      "category": "Containers",
+      "keywords": [
+        "acr",
+        "images",
+        "oci"
+      ],
+      "file": "azure-container-registry.svg"
+    },
+    {
+      "name": "azure-content-safety",
+      "label": "Content Safety",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "moderation",
+        "ai safety"
+      ],
+      "file": "azure-content-safety.svg"
+    },
+    {
+      "name": "azure-cosmos-db",
+      "label": "Azure Cosmos DB",
+      "category": "Databases",
+      "keywords": [
+        "nosql",
+        "document",
+        "kv",
+        "vector",
+        "global database"
+      ],
+      "file": "azure-cosmos-db.svg"
+    },
+    {
+      "name": "azure-data-explorer",
+      "label": "Azure Data Explorer",
+      "category": "Analytics",
+      "keywords": [
+        "kusto",
+        "logs",
+        "analytics",
+        "time series"
+      ],
+      "file": "azure-data-explorer.svg"
+    },
+    {
+      "name": "azure-data-factory",
+      "label": "Data Factory",
+      "category": "Analytics",
+      "keywords": [
+        "etl",
+        "pipelines"
+      ],
+      "file": "azure-data-factory.svg"
+    },
+    {
+      "name": "azure-database-migration-service",
+      "label": "Azure Database Migration Service",
+      "category": "Migration",
+      "keywords": [
+        "migration",
+        "database"
+      ],
+      "file": "azure-database-migration-service.svg"
+    },
+    {
+      "name": "azure-databricks",
+      "label": "Azure Databricks",
+      "category": "Analytics",
+      "keywords": [
+        "spark",
+        "lakehouse"
+      ],
+      "file": "azure-databricks.svg"
+    },
+    {
+      "name": "azure-ddos-custom-policy",
+      "label": "DDoS custom policy",
+      "category": "Security",
+      "keywords": [
+        "ddos",
+        "policy"
+      ],
+      "file": "azure-ddos-custom-policy.svg"
+    },
+    {
+      "name": "azure-ddos-protection",
+      "label": "DDoS Protection",
+      "category": "Security",
+      "keywords": [
+        "ddos",
+        "mitigation"
+      ],
+      "file": "azure-ddos-protection.svg"
+    },
+    {
+      "name": "azure-defender-for-cloud",
+      "label": "Microsoft Defender for Cloud",
+      "category": "Security",
+      "keywords": [
+        "security posture",
+        "cspm",
+        "threat protection"
+      ],
+      "file": "azure-defender-for-cloud.svg"
+    },
+    {
+      "name": "azure-devops",
+      "label": "Azure DevOps",
+      "category": "DevOps",
+      "keywords": [
+        "ci/cd",
+        "pipelines"
+      ],
+      "file": "azure-devops.svg"
+    },
+    {
+      "name": "azure-disks",
+      "label": "Managed disks",
+      "category": "Storage",
+      "keywords": [
+        "block storage",
+        "disk"
+      ],
+      "file": "azure-disks.svg"
+    },
+    {
+      "name": "azure-dns-private-resolver",
+      "label": "DNS Private Resolver",
+      "category": "Networking",
+      "keywords": [
+        "dns",
+        "resolver",
+        "private"
+      ],
+      "file": "azure-dns-private-resolver.svg"
+    },
+    {
+      "name": "azure-dns-security-policy",
+      "label": "DNS security policy",
+      "category": "Networking",
+      "keywords": [
+        "dns",
+        "security",
+        "filtering"
+      ],
+      "file": "azure-dns-security-policy.svg"
+    },
+    {
+      "name": "azure-dns-zones",
+      "label": "DNS zones",
+      "category": "Networking",
+      "keywords": [
+        "dns",
+        "domain"
+      ],
+      "file": "azure-dns-zones.svg"
+    },
+    {
+      "name": "azure-documentdb",
+      "label": "Azure DocumentDB",
+      "category": "Databases",
+      "keywords": [
+        "nosql",
+        "document",
+        "mongodb"
+      ],
+      "file": "azure-documentdb.svg"
+    },
+    {
+      "name": "azure-edge-actions",
+      "label": "Edge Actions",
+      "category": "Networking",
+      "keywords": [
+        "edge",
+        "functions",
+        "serverless",
+        "compute"
+      ],
+      "file": "azure-edge-actions.svg"
+    },
+    {
+      "name": "azure-entra-external-id",
+      "label": "Microsoft Entra External ID",
+      "category": "Identity",
+      "keywords": [
+        "ciam",
+        "b2c",
+        "identity"
+      ],
+      "file": "azure-entra-external-id.svg"
+    },
+    {
+      "name": "azure-entra-id-protection",
+      "label": "Microsoft Entra ID Protection",
+      "category": "Identity",
+      "keywords": [
+        "iam",
+        "identity",
+        "sso",
+        "active directory"
+      ],
+      "file": "azure-entra-id-protection.svg"
+    },
+    {
+      "name": "azure-entra-internet-access",
+      "label": "Microsoft Entra Internet Access",
+      "category": "Identity",
+      "keywords": [
+        "sse",
+        "swg",
+        "zero trust"
+      ],
+      "file": "azure-entra-internet-access.svg"
+    },
+    {
+      "name": "azure-entra-private-access",
+      "label": "Microsoft Entra Private Access",
+      "category": "Identity",
+      "keywords": [
+        "ztna",
+        "zero trust"
+      ],
+      "file": "azure-entra-private-access.svg"
+    },
+    {
+      "name": "azure-event-grid-topics",
+      "label": "Event Grid topics",
+      "category": "Integration",
+      "keywords": [
+        "events",
+        "pub/sub",
+        "webhooks"
+      ],
+      "file": "azure-event-grid-topics.svg"
+    },
+    {
+      "name": "azure-event-hubs",
+      "label": "Event Hubs",
+      "category": "Integration",
+      "keywords": [
+        "streaming",
+        "kafka",
+        "events"
+      ],
+      "file": "azure-event-hubs.svg"
+    },
+    {
+      "name": "azure-expressroute",
+      "label": "ExpressRoute",
+      "category": "Networking",
+      "keywords": [
+        "private connectivity",
+        "hybrid",
+        "interconnect"
+      ],
+      "file": "azure-expressroute.svg"
+    },
+    {
+      "name": "azure-files",
+      "label": "Azure Files",
+      "category": "Storage",
+      "keywords": [
+        "file share",
+        "smb",
+        "nfs"
+      ],
+      "file": "azure-files.svg"
+    },
+    {
+      "name": "azure-firewall",
+      "label": "Firewall",
+      "category": "Security",
+      "keywords": [
+        "firewall",
+        "network security"
+      ],
+      "file": "azure-firewall.svg"
+    },
+    {
+      "name": "azure-firewall-manager",
+      "label": "Firewall Manager",
+      "category": "Security",
+      "keywords": [
+        "firewall",
+        "policy"
+      ],
+      "file": "azure-firewall-manager.svg"
+    },
+    {
+      "name": "azure-foundry-agent-service",
+      "label": "Foundry Agent Service",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "agents",
+        "ai"
+      ],
+      "file": "azure-foundry-agent-service.svg"
+    },
+    {
+      "name": "azure-foundry-models",
+      "label": "Foundry Models",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "llm",
+        "models",
+        "inference"
+      ],
+      "file": "azure-foundry-models.svg"
+    },
+    {
+      "name": "azure-front-door",
+      "label": "Front Door and CDN profiles",
+      "category": "Networking",
+      "keywords": [
+        "cdn",
+        "edge",
+        "cache",
+        "waf",
+        "global load balancing"
+      ],
+      "file": "azure-front-door.svg"
+    },
+    {
+      "name": "azure-function-apps",
+      "label": "Functions",
+      "category": "Compute",
+      "keywords": [
+        "serverless",
+        "functions",
+        "faas"
+      ],
+      "file": "azure-function-apps.svg"
+    },
+    {
+      "name": "azure-globe",
+      "label": "Globe",
+      "category": "Generic",
+      "keywords": [
+        "internet",
+        "web",
+        "global"
+      ],
+      "file": "azure-globe.svg"
+    },
+    {
+      "name": "azure-key-vault",
+      "label": "Key Vault",
+      "category": "Security",
+      "keywords": [
+        "secrets",
+        "certificates",
+        "keys",
+        "kms"
+      ],
+      "file": "azure-key-vault.svg"
+    },
+    {
+      "name": "azure-kubernetes-fleet-manager",
+      "label": "Kubernetes Fleet Manager",
+      "category": "Containers",
+      "keywords": [
+        "kubernetes",
+        "multi-cluster"
+      ],
+      "file": "azure-kubernetes-fleet-manager.svg"
+    },
+    {
+      "name": "azure-kubernetes-service",
+      "label": "Azure Kubernetes Service",
+      "category": "Containers",
+      "keywords": [
+        "aks",
+        "kubernetes",
+        "k8s"
+      ],
+      "file": "azure-kubernetes-service.svg"
+    },
+    {
+      "name": "azure-load-balancer",
+      "label": "Load Balancer",
+      "category": "Networking",
+      "keywords": [
+        "load balancing",
+        "l4"
+      ],
+      "file": "azure-load-balancer.svg"
+    },
+    {
+      "name": "azure-load-testing",
+      "label": "Azure Load Testing",
+      "category": "DevOps",
+      "keywords": [
+        "load test",
+        "performance"
+      ],
+      "file": "azure-load-testing.svg"
+    },
+    {
+      "name": "azure-local-network-gateway",
+      "label": "Local network gateway",
+      "category": "Networking",
+      "keywords": [
+        "on-premises",
+        "vpn"
+      ],
+      "file": "azure-local-network-gateway.svg"
+    },
+    {
+      "name": "azure-log-analytics-workspace",
+      "label": "Log Analytics workspaces",
+      "category": "Observability",
+      "keywords": [
+        "logs",
+        "kql"
+      ],
+      "file": "azure-log-analytics-workspace.svg"
+    },
+    {
+      "name": "azure-logic-apps",
+      "label": "Logic Apps",
+      "category": "Integration",
+      "keywords": [
+        "workflow",
+        "integration"
+      ],
+      "file": "azure-logic-apps.svg"
+    },
+    {
+      "name": "azure-machine-learning",
+      "label": "Azure Machine Learning",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "ml",
+        "training",
+        "inference"
+      ],
+      "file": "azure-machine-learning.svg"
+    },
+    {
+      "name": "azure-managed-cassandra",
+      "label": "Azure Managed Instance for Apache Cassandra",
+      "category": "Databases",
+      "keywords": [
+        "cassandra",
+        "nosql",
+        "wide column"
+      ],
+      "file": "azure-managed-cassandra.svg"
+    },
+    {
+      "name": "azure-managed-grafana",
+      "label": "Azure Managed Grafana",
+      "category": "Observability",
+      "keywords": [
+        "grafana",
+        "dashboards"
+      ],
+      "file": "azure-managed-grafana.svg"
+    },
+    {
+      "name": "azure-managed-identities",
+      "label": "Managed identities",
+      "category": "Identity",
+      "keywords": [
+        "iam",
+        "identity",
+        "workload identity"
+      ],
+      "file": "azure-managed-identities.svg"
+    },
+    {
+      "name": "azure-managed-redis",
+      "label": "Azure Managed Redis",
+      "category": "Databases",
+      "keywords": [
+        "cache",
+        "redis",
+        "kv",
+        "in-memory"
+      ],
+      "file": "azure-managed-redis.svg"
+    },
+    {
+      "name": "azure-metrics",
+      "label": "Metrics",
+      "category": "Observability",
+      "keywords": [
+        "metrics",
+        "monitoring"
+      ],
+      "file": "azure-metrics.svg"
+    },
+    {
+      "name": "azure-mobile",
+      "label": "Mobile",
+      "category": "Generic",
+      "keywords": [
+        "client",
+        "phone",
+        "app"
+      ],
+      "file": "azure-mobile.svg"
+    },
+    {
+      "name": "azure-monitor",
+      "label": "Azure Monitor",
+      "category": "Observability",
+      "keywords": [
+        "monitoring",
+        "metrics",
+        "logs"
+      ],
+      "file": "azure-monitor.svg"
+    },
+    {
+      "name": "azure-multifactor-authentication",
+      "label": "Multifactor authentication",
+      "category": "Identity",
+      "keywords": [
+        "mfa",
+        "2fa",
+        "identity"
+      ],
+      "file": "azure-multifactor-authentication.svg"
+    },
+    {
+      "name": "azure-mysql",
+      "label": "Azure Database for MySQL",
+      "category": "Databases",
+      "keywords": [
+        "mysql",
+        "sql",
+        "relational"
+      ],
+      "file": "azure-mysql.svg"
+    },
+    {
+      "name": "azure-nat-gateway",
+      "label": "NAT gateway",
+      "category": "Networking",
+      "keywords": [
+        "nat",
+        "egress"
+      ],
+      "file": "azure-nat-gateway.svg"
+    },
+    {
+      "name": "azure-network-security-group",
+      "label": "Network security group",
+      "category": "Networking",
+      "keywords": [
+        "firewall",
+        "acl",
+        "security"
+      ],
+      "file": "azure-network-security-group.svg"
+    },
+    {
+      "name": "azure-network-watcher",
+      "label": "Network Watcher",
+      "category": "Networking",
+      "keywords": [
+        "monitoring",
+        "diagnostics",
+        "network"
+      ],
+      "file": "azure-network-watcher.svg"
+    },
+    {
+      "name": "azure-notification-hubs",
+      "label": "Notification Hubs",
+      "category": "Integration",
+      "keywords": [
+        "push",
+        "mobile"
+      ],
+      "file": "azure-notification-hubs.svg"
+    },
+    {
+      "name": "azure-on-premises-data-gateway",
+      "label": "On-premises data gateway",
+      "category": "Generic",
+      "keywords": [
+        "on-premises",
+        "datacenter",
+        "hybrid"
+      ],
+      "file": "azure-on-premises-data-gateway.svg"
+    },
+    {
+      "name": "azure-openai",
+      "label": "Azure OpenAI",
+      "category": "AI + Machine Learning",
+      "keywords": [
+        "llm",
+        "gpt",
+        "inference",
+        "genai"
+      ],
+      "file": "azure-openai.svg"
+    },
+    {
+      "name": "azure-peering-service",
+      "label": "Peering Service",
+      "category": "Networking",
+      "keywords": [
+        "peering",
+        "internet"
+      ],
+      "file": "azure-peering-service.svg"
+    },
+    {
+      "name": "azure-policy",
+      "label": "Azure Policy",
+      "category": "Management",
+      "keywords": [
+        "governance",
+        "compliance"
+      ],
+      "file": "azure-policy.svg"
+    },
+    {
+      "name": "azure-postgresql",
+      "label": "Azure Database for PostgreSQL",
+      "category": "Databases",
+      "keywords": [
+        "postgres",
+        "sql",
+        "relational"
+      ],
+      "file": "azure-postgresql.svg"
+    },
+    {
+      "name": "azure-private-endpoint",
+      "label": "Private endpoints",
+      "category": "Networking",
+      "keywords": [
+        "private link",
+        "network"
+      ],
+      "file": "azure-private-endpoint.svg"
+    },
+    {
+      "name": "azure-private-link",
+      "label": "Private Link",
+      "category": "Networking",
+      "keywords": [
+        "private endpoint",
+        "network"
+      ],
+      "file": "azure-private-link.svg"
+    },
+    {
+      "name": "azure-private-link-service",
+      "label": "Private Link service",
+      "category": "Networking",
+      "keywords": [
+        "private link",
+        "network"
+      ],
+      "file": "azure-private-link-service.svg"
+    },
+    {
+      "name": "azure-prometheus",
+      "label": "Azure Monitor managed service for Prometheus",
+      "category": "Observability",
+      "keywords": [
+        "prometheus",
+        "metrics"
+      ],
+      "file": "azure-prometheus.svg"
+    },
+    {
+      "name": "azure-public-ip-address",
+      "label": "Public IP address",
+      "category": "Networking",
+      "keywords": [
+        "ip",
+        "address"
+      ],
+      "file": "azure-public-ip-address.svg"
+    },
+    {
+      "name": "azure-recovery-services-vault",
+      "label": "Recovery Services vaults",
+      "category": "Storage",
+      "keywords": [
+        "backup",
+        "disaster recovery"
+      ],
+      "file": "azure-recovery-services-vault.svg"
+    },
+    {
+      "name": "azure-resource-groups",
+      "label": "Resource groups",
+      "category": "Management",
+      "keywords": [
+        "resources",
+        "grouping"
+      ],
+      "file": "azure-resource-groups.svg"
+    },
+    {
+      "name": "azure-sentinel",
+      "label": "Microsoft Sentinel",
+      "category": "Security",
+      "keywords": [
+        "siem",
+        "soar",
+        "security analytics"
+      ],
+      "file": "azure-sentinel.svg"
+    },
+    {
+      "name": "azure-service-bus",
+      "label": "Service Bus",
+      "category": "Integration",
+      "keywords": [
+        "queue",
+        "messaging",
+        "pub/sub"
+      ],
+      "file": "azure-service-bus.svg"
+    },
+    {
+      "name": "azure-signalr",
+      "label": "SignalR",
+      "category": "Integration",
+      "keywords": [
+        "websocket",
+        "realtime"
+      ],
+      "file": "azure-signalr.svg"
+    },
+    {
+      "name": "azure-sql-database",
+      "label": "SQL Database",
+      "category": "Databases",
+      "keywords": [
+        "sql",
+        "relational",
+        "database"
+      ],
+      "file": "azure-sql-database.svg"
+    },
+    {
+      "name": "azure-sql-managed-instance",
+      "label": "SQL Managed Instance",
+      "category": "Databases",
+      "keywords": [
+        "sql",
+        "relational"
+      ],
+      "file": "azure-sql-managed-instance.svg"
+    },
+    {
+      "name": "azure-static-web-apps",
+      "label": "Static Web Apps",
+      "category": "Compute",
+      "keywords": [
+        "static site",
+        "jamstack",
+        "hosting",
+        "frontend"
+      ],
+      "file": "azure-static-web-apps.svg"
+    },
+    {
+      "name": "azure-storage-account",
+      "label": "Storage accounts",
+      "category": "Storage",
+      "keywords": [
+        "object storage",
+        "blob",
+        "s3"
+      ],
+      "file": "azure-storage-account.svg"
+    },
+    {
+      "name": "azure-storage-container",
+      "label": "Storage container",
+      "category": "Storage",
+      "keywords": [
+        "blob",
+        "bucket"
+      ],
+      "file": "azure-storage-container.svg"
+    },
+    {
+      "name": "azure-storage-queue",
+      "label": "Queue Storage",
+      "category": "Integration",
+      "keywords": [
+        "queue",
+        "messages"
+      ],
+      "file": "azure-storage-queue.svg"
+    },
+    {
+      "name": "azure-stream-analytics",
+      "label": "Stream Analytics",
+      "category": "Analytics",
+      "keywords": [
+        "streaming",
+        "real-time analytics"
+      ],
+      "file": "azure-stream-analytics.svg"
+    },
+    {
+      "name": "azure-subnet",
+      "label": "Subnet",
+      "category": "Networking",
+      "keywords": [
+        "network",
+        "vnet"
+      ],
+      "file": "azure-subnet.svg"
+    },
+    {
+      "name": "azure-synapse-analytics",
+      "label": "Azure Synapse Analytics",
+      "category": "Analytics",
+      "keywords": [
+        "data warehouse",
+        "analytics"
+      ],
+      "file": "azure-synapse-analytics.svg"
+    },
+    {
+      "name": "azure-table-storage",
+      "label": "Table Storage",
+      "category": "Databases",
+      "keywords": [
+        "kv",
+        "nosql",
+        "table"
+      ],
+      "file": "azure-table-storage.svg"
+    },
+    {
+      "name": "azure-traffic-manager",
+      "label": "Traffic Manager",
+      "category": "Networking",
+      "keywords": [
+        "dns",
+        "global load balancing",
+        "failover"
+      ],
+      "file": "azure-traffic-manager.svg"
+    },
+    {
+      "name": "azure-users",
+      "label": "Users",
+      "category": "Generic",
+      "keywords": [
+        "user",
+        "people",
+        "actor",
+        "client"
+      ],
+      "file": "azure-users.svg"
+    },
+    {
+      "name": "azure-virtual-machine",
+      "label": "Virtual machine",
+      "category": "Compute",
+      "keywords": [
+        "vm",
+        "server",
+        "iaas"
+      ],
+      "file": "azure-virtual-machine.svg"
+    },
+    {
+      "name": "azure-virtual-network",
+      "label": "Virtual Network",
+      "category": "Networking",
+      "keywords": [
+        "vnet",
+        "network",
+        "vpc"
+      ],
+      "file": "azure-virtual-network.svg"
+    },
+    {
+      "name": "azure-virtual-network-gateway",
+      "label": "Virtual network gateway",
+      "category": "Networking",
+      "keywords": [
+        "vpn",
+        "gateway",
+        "hybrid"
+      ],
+      "file": "azure-virtual-network-gateway.svg"
+    },
+    {
+      "name": "azure-virtual-wan",
+      "label": "Virtual WAN",
+      "category": "Networking",
+      "keywords": [
+        "wan",
+        "hub",
+        "sd-wan"
+      ],
+      "file": "azure-virtual-wan.svg"
+    },
+    {
+      "name": "azure-vm-scale-sets",
+      "label": "Virtual machine scale sets",
+      "category": "Compute",
+      "keywords": [
+        "autoscaling",
+        "vm"
+      ],
+      "file": "azure-vm-scale-sets.svg"
+    },
+    {
+      "name": "azure-web-application-firewall",
+      "label": "Web Application Firewall policies",
+      "category": "Security",
+      "keywords": [
+        "waf",
+        "owasp",
+        "bot protection"
+      ],
+      "file": "azure-web-application-firewall.svg"
+    },
+    {
+      "name": "azure-web-pubsub",
+      "label": "Azure Web PubSub",
+      "category": "Integration",
+      "keywords": [
+        "websocket",
+        "pub/sub",
+        "realtime"
+      ],
+      "file": "azure-web-pubsub.svg"
+    }
+  ]
+}

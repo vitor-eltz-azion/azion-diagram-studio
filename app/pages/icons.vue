@@ -4,7 +4,15 @@ import InputText from '@aziontech/webkit/input-text'
 import SegmentedButton from '@aziontech/webkit/segmented-button'
 import EmptyState from '@aziontech/webkit/empty-state'
 import Item from '@aziontech/webkit/item'
-import { iconCatalog, iconSvg, iconLabel } from '~/data/icons'
+import Link from '@aziontech/webkit/link'
+import {
+  iconCatalog,
+  iconFamilies,
+  iconSearchText,
+  iconSvg,
+  iconLabel,
+  vendorFamilies,
+} from '~/data/icons'
 import { copyText } from '~/utils/export'
 definePageMeta({ title: 'Icon library' })
 const studio = useStudio(),
@@ -12,13 +20,17 @@ const studio = useStudio(),
   family = ref('Azion'),
   selected = ref(''),
   detailOpen = ref(false)
-const families = ['Azion', 'General'].map((value) => ({ value, label: value }))
+const families = iconFamilies.map((value) => ({ value, label: value }))
 const filtered = computed(() =>
   iconCatalog.filter(
-    (i) =>
-      i.family === family.value &&
-      `${i.name} ${iconLabel(i.name)}`.toLowerCase().includes(search.value.toLowerCase())
+    (i) => i.family === family.value && iconSearchText(i).includes(search.value.toLowerCase())
   )
+)
+const vendor = computed(() => vendorFamilies.find((f) => f.family === family.value))
+const attribution = computed(() =>
+  vendor.value?.license.attribution
+    ? vendor.value.license.attribution.replace(/\s*\(https?:[^)]*\)/g, '')
+    : `Official ${vendor.value?.vendor} architecture icons.`
 )
 function open(name: string) {
   selected.value = name
@@ -48,16 +60,29 @@ async function copy(value: string, what: string) {
               ><template #iconLeft><i aria-hidden="true" class="pi pi-search" /></template
             ></InputText>
           </div>
-          <SegmentedButton
-            v-model="family"
-            :options="families"
-            aria-label="Icon family"
-            size="large"
-          />
+          <div class="max-w-full overflow-x-auto">
+            <SegmentedButton
+              v-model="family"
+              :options="families"
+              aria-label="Icon family"
+              size="large"
+            />
+          </div>
           <p class="ml-auto text-body-sm text-(--text-muted) tabular-nums" aria-live="polite">
             {{ filtered.length }} of {{ iconCatalog.length }} icons
           </p>
         </div>
+        <p v-if="vendor" class="text-body-sm text-(--text-muted)">
+          {{ attribution }}
+          Use them only to represent {{ vendor.vendor }} services.
+          <Link
+            :href="vendor.license.termsUrl"
+            label="Usage terms"
+            size="small"
+            target="_blank"
+            rel="noopener"
+          />
+        </p>
         <ul v-if="filtered.length" class="icon-grid" aria-label="Icons">
           <li v-for="icon in filtered" :key="icon.name" class="flex">
             <Item kind="outline" size="small" as-child>

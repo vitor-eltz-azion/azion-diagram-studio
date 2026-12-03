@@ -2,7 +2,7 @@
 
 Create, validate, and render Azion architecture diagrams from JSON, on the command line or from JavaScript and TypeScript. It's built for people and AI agents alike: every command reads and writes JSON, and errors come back as machine-readable diagnostics.
 
-- Six ready-made templates and 402 Azion and general infrastructure icons
+- Six ready-made templates, 402 Azion and general infrastructure icons, and 466 official AWS, Azure, Cloudflare, and Google Cloud architecture icons for comparison and migration diagrams
 - Dark and light themes
 - Automatic layout for specs without coordinates
 - SVG, HTML, and PNG output, with no browser, API key, or network access needed
@@ -36,6 +36,14 @@ azion-diagram render --input diagram.json --format svg,html,png --out-dir export
 
 `exports/` now holds the diagram as SVG, HTML, and PNG. Run `azion-diagram --help` to see every command and option.
 
+## Install the agent skill
+
+```sh
+npx -y azion-diagram init
+```
+
+`init` copies the `azion-diagram` skill (instructions, naming rules, starter specs, and the `compose.mjs` layout script) into the current folder, at `.claude/skills/azion-diagram` for Claude Code and `.agents/skills/azion-diagram` for Codex and other agents that read `.agents/skills`. Pass `--claude` or `--codex` to install only one. An existing install is left alone and reported as `skipped`; add `--force` to update it to the CLI's version.
+
 ## Workflow for agents
 
 1. Discover the supported identifiers with `azion-diagram templates` and `azion-diagram icons --search storage`.
@@ -64,8 +72,9 @@ Without `--layout`, every node needs `x` and `y`. `layout --input diagram.json -
 
 | Command                                       | Result                                                                |
 | --------------------------------------------- | --------------------------------------------------------------------- |
+| `init [--claude] [--codex] [--force]`         | Installs the agent skill in `.claude/skills` and `.agents/skills`     |
 | `templates`                                   | JSON list of template IDs, titles, categories, and node counts        |
-| `icons --search term --family Azion`          | JSON icon names and current product labels (`General` also supported) |
+| `icons --search term --family Azion`          | JSON icon names and current product labels (`General`, `AWS`, `Azure`, `Cloudflare`, `GCP` also supported) |
 | `schema --out schema.json`                    | JSON Schema for editor tooling and agent structured output            |
 | `create --template blank --title "My design"` | Normalized editable JSON on stdout                                    |
 | `validate --input -`                          | JSON validation result; reads stdin                                   |
@@ -92,11 +101,11 @@ Without `--layout`, every node needs `x` and `y`. `layout --input diagram.json -
 
 ## Diagram model
 
-The package ships its JSON Schema as `diagram.schema.json` (also exported as `azion-diagram/schema` and printed by `azion-diagram schema`) and six example diagrams in `examples/`.
+The package ships its JSON Schema as `diagram.schema.json` (also exported as `azion-diagram/schema` and printed by `azion-diagram schema`) and an example diagram for each of the 17 templates in `examples/`.
 
 - IDs must be unique across all objects.
 - Each connection references two existing, distinct nodes.
-- Use `ai-*` icons for Azion products and `pi-*` icons for general infrastructure.
+- Use `ai-*` icons for Azion products and `pi-*` icons for general infrastructure. Use `aws-*`, `azure-*`, `cf-*`, and `gcp-*` icons only for that vendor's own services, such as the source side of a migration diagram.
 - Nodes support the `card`, `rectangle`, `ellipse`, `diamond`, and `text` shapes, with adjustable dimensions, accents, and locks.
 - Boundaries support position, size, lock, and `moveChildren`.
 - Edges support `orthogonal`, `straight`, and `curved` routing; `end`, `both`, or `none` arrowheads; and dashed lines for asynchronous flows.
@@ -140,7 +149,7 @@ npm ci
 npm run check
 ```
 
-`npm run check` builds the package and runs the tests. Maintainers can refresh the icons, colors, and Sora font from a Webkit checkout with `node scripts/sync-assets.mjs`, then rebuild.
+`npm run check` builds the package and runs the tests. Maintainers can refresh the icons, colors, and Sora font from a Webkit checkout with `node scripts/sync-assets.mjs`, then rebuild. Vendor icons live in `assets/vendor-icons/<vendor>/` (SVGs plus `manifest.json`); run `node scripts/sync-vendor-icons.mjs` after changing them.
 
 Found a bug or have an idea? [Open an issue](https://github.com/vitor-eltz-azion/azion-diagram-studio/issues).
 
@@ -148,4 +157,4 @@ Found a bug or have an idea? [Open an issue](https://github.com/vitor-eltz-azion
 
 MIT © Vitor Eltz. See `LICENSE`.
 
-The bundled Azion Webkit icons and color tokens are MIT-licensed by Azion Technologies, and the Sora font is under the SIL Open Font License 1.1. See `THIRD_PARTY_NOTICES.md` for details. Azion and other product names and logos are trademarks of their respective owners.
+The bundled Azion Webkit icons and color tokens are MIT-licensed by Azion Technologies, and the Sora font is under the SIL Open Font License 1.1. See `THIRD_PARTY_NOTICES.md` for details. The AWS, Azure, Cloudflare, and Google Cloud icons aren't covered by the MIT license; each vendor's terms apply, as listed in `THIRD_PARTY_NOTICES.md`. Azion and other product names and logos are trademarks of their respective owners.
