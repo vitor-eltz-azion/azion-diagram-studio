@@ -25,30 +25,23 @@ export default {
   storage: [
     {
       name: 'diagram',
-      prefix: '20261008181525',
+      workloadsAccess: 'read_only',
       dir: '.output/public',
-      workloadsAccess: 'read_only'
+      prefix: '20261203152023'
     }
   ],
-  connectors: [
-    {
-      name: 'azion-diagram',
-      active: true,
-      type: 'storage',
-      attributes: {
-        bucket: 'diagram',
-        prefix: '20261008181525'
-      }
-    }
-  ],
+  firewall: [],
   functions: [
     {
       name: 'azion-diagram',
       path: './functions/handler.js',
+      runtime: 'azion_js',
+      executionEnvironment: 'application',
+      active: true,
       bindings: {
         storage: {
           bucket: 'diagram',
-          prefix: '20261008181525'
+          prefix: '20261203152023'
         }
       }
     }
@@ -56,14 +49,37 @@ export default {
   applications: [
     {
       name: 'azion-diagram',
+      active: true,
+      debug: false,
+      edgeCacheEnabled: true,
+      functionsEnabled: true,
+      applicationAcceleratorEnabled: true,
+      imageProcessorEnabled: false,
       cache: [
         {
           name: 'azion-diagram',
+          stale: false,
           browser: {
             maxAgeSeconds: 7200
           },
           edge: {
             maxAgeSeconds: 7200
+          },
+          methods: {
+            post: false,
+            options: false
+          },
+          queryStringSort: false,
+          tieredCache: {
+            enabled: false
+          },
+          cacheByQueryString: {
+            option: 'ignore',
+            list: []
+          },
+          cacheByCookie: {
+            option: 'ignore',
+            list: []
           }
         }
       ],
@@ -253,14 +269,68 @@ export default {
               }
             ]
           }
+        ],
+        response: [
+          {
+            name: 'enable gzip',
+            active: true,
+            criteria: [
+              [
+                {
+                  variable: '${request_uri}',
+                  conditional: 'if',
+                  operator: 'exists'
+                }
+              ]
+            ],
+            behaviors: [
+              {
+                type: 'enable_gzip'
+              }
+            ]
+          },
+          {
+            name: 'debug',
+            active: true,
+            criteria: [
+              [
+                {
+                  variable: '${uri}',
+                  conditional: 'if',
+                  operator: 'starts_with',
+                  argument: '/'
+                }
+              ]
+            ],
+            behaviors: [
+              {
+                type: 'add_response_header',
+                attributes: {
+                  value: 'debug: v1'
+                }
+              }
+            ]
+          }
         ]
       },
       functionsInstances: [
         {
           name: 'azion-diagram',
-          ref: 'azion-diagram'
+          ref: 'azion-diagram',
+          active: true
         }
       ]
+    }
+  ],
+  connectors: [
+    {
+      name: 'azion-diagram',
+      active: true,
+      type: 'storage',
+      attributes: {
+        bucket: 'diagram',
+        prefix: '20261203152023'
+      }
     }
   ],
   workloads: [
@@ -268,6 +338,20 @@ export default {
       name: 'azion-diagram',
       active: true,
       infrastructure: 1,
+      workloadDomainAllowAccess: true,
+      domains: ['diagramstudio.azion.app'],
+      tls: {
+        certificate: null,
+        minimumVersion: 'tls_1_3'
+      },
+      protocols: {
+        http: {
+          versions: ['http1', 'http2', 'http3'],
+          httpPorts: [80],
+          httpsPorts: [443],
+          quicPorts: [443]
+        }
+      },
       deployments: [
         {
           name: 'azion-diagram',
@@ -276,11 +360,14 @@ export default {
           strategy: {
             type: 'default',
             attributes: {
-              application: 'azion-diagram'
+              application: 'azion-diagram',
+              firewall: null,
+              customPage: null
             }
           }
         }
       ]
     }
-  ]
+  ],
+  version: 4
 }

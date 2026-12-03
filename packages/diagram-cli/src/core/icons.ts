@@ -1,6 +1,26 @@
 import { iconAssets } from '../generated/assets.js'
-export const iconCatalog = iconAssets
+import { vendorFamilies, vendorIconAssets } from '../generated/vendor-assets.js'
+export interface IconAsset {
+  name: string
+  svg: string
+  family: string
+  label?: string
+  category?: string
+  keywords?: string[]
+}
+export const iconCatalog: IconAsset[] = [...iconAssets, ...vendorIconAssets]
+export const iconFamilies = ['Azion', 'General', ...vendorFamilies.map((f) => f.family)]
+export { vendorFamilies }
 const index = new Map(iconCatalog.map((icon) => [icon.name, icon.svg]))
+const families = new Map(iconCatalog.map((icon) => [icon.name, icon.family]))
+export function iconFamily(name: string) {
+  return families.get(name) || ''
+}
+export function iconSearchText(icon: IconAsset) {
+  return [icon.name, iconLabel(icon.name), icon.category, ...(icon.keywords || [])]
+    .join(' ')
+    .toLowerCase()
+}
 export function iconSvg(name: string, namespace = ''): string {
   let svg = index.get(name) || index.get('pi-box')!
   if (!svg.includes('viewBox=')) {
@@ -30,9 +50,11 @@ export const productNames: Record<string, string> = {
   'ai-edge-dns': 'DNS',
   'ai-digital-certificates': 'Certificate Manager',
 }
+const vendorLabels = new Map(vendorIconAssets.map((icon) => [icon.name, icon.label]))
 export function iconLabel(name: string) {
   return (
     productNames[name] ||
+    vendorLabels.get(name) ||
     name
       .replace(/^(ai|pi)-/, '')
       .split('-')

@@ -1,11 +1,13 @@
 ---
 name: azion-diagram
-description: Create, edit, validate, and render Azion architecture diagrams with the azion-diagram CLI from npm, producing editable Diagram Studio JSON plus SVG, PNG, or HTML in the format Azion expects (official product names and icons, an AZION PLATFORM boundary, left-to-right request flow, dashed async flows, and the template grid). Use when asked to draw, diagram, sketch, or visualize an architecture, request flow, or solution that involves Azion products such as Applications, Functions, Firewall, WAF, Object Storage, SQL Database, KV Store, Data Stream, Load Balancer, or Edge DNS; when turning an architecture description into a diagram; when adapting an official Azion template; when updating a Diagram Studio JSON or SVG export; when re-exporting a diagram in another theme or format; or when checking a diagram for deprecated Azion names. Not for marketing illustrations, hero graphics, or OG images (use azion-illustration).
+description: Create, edit, validate, and render Azion architecture diagrams with the azion-diagram CLI from npm, producing editable Diagram Studio JSON plus SVG, PNG, or HTML in the format Azion expects (official product names and icons, an AZION PLATFORM boundary, left-to-right request flow, dashed async flows, and the template grid). Use when asked to draw, diagram, sketch, or visualize an architecture, request flow, or solution that involves Azion products such as Applications, Functions, Firewall, WAF, Object Storage, SQL Database, KV Store, Data Stream, Load Balancer, or Edge DNS; when turning an architecture description into a diagram; when adapting an official Azion template; when updating a Diagram Studio JSON or SVG export; when re-exporting a diagram in another theme or format; when drawing a migration or comparison diagram from AWS, Azure, Google Cloud (GCP), or Cloudflare to Azion with those vendors' official icons; or when checking a diagram for deprecated Azion names. Not for marketing illustrations, hero graphics, or OG images (use azion-illustration).
 ---
 
 # Azion architecture diagrams
 
 Diagrams are JSON. Lay them out with `scripts/compose.mjs` (in this skill's directory), then validate and render them with the published CLI, `npx -y azion-diagram` (Node.js 22+). SVG, PNG, and HTML are exports; every SVG embeds its JSON, so Diagram Studio and `compose.mjs --extract` can read it back.
+
+This skill ships with the CLI. `npx -y azion-diagram@latest init --force` updates it in place (`--claude` or `--codex` for one copy).
 
 ## Pick the path
 
@@ -16,12 +18,13 @@ Diagrams are JSON. Lay them out with `scripts/compose.mjs` (in this skill's dire
 | Changes to a diagram they already have (JSON, or SVG from Diagram Studio or this CLI) | "Editing an existing diagram" in [references/patterns.md](references/patterns.md)                                           |
 | Another format, theme, or size of an existing diagram                                 | `render` with `--format`, `--theme`, `--scale`                                                                              |
 | A text brief to rebuild the diagram in another tool                                   | `npx -y azion-diagram prompt --input diagram.json`                                                                          |
+| A migration or comparison with AWS, Azure, Google Cloud, or Cloudflare                | The workflow below, starting from "Migration and comparison diagrams" in [references/patterns.md](references/patterns.md)   |
 
 ## Workflow for a new diagram
 
 1. **Frame the story.** Settle who starts the flow, which Azion products handle it in what order, and what the customer owns at the end. When the request is vague, make sensible assumptions and record them in `notes` rather than asking.
 2. **Pick names and icons** from [references/naming.md](references/naming.md). Labels are official product names; the role goes in the subtitle. Don't trust the labels that `icons` prints for legacy icons.
-3. **Write a spec.** Start from the closest file in `assets/specs/` (the six official templates) or write one from scratch. The format is in [references/model.md](references/model.md); placement and relationship rules are in [references/patterns.md](references/patterns.md).
+3. **Write a spec.** Start from the closest file in `assets/specs/` (the official templates) or write one from scratch. The format is in [references/model.md](references/model.md); placement and relationship rules are in [references/patterns.md](references/patterns.md).
 4. **Compose** the spec:
    ```sh
    node <skill-dir>/scripts/compose.mjs spec.json --out diagram.json --force
@@ -55,6 +58,7 @@ Diagrams are JSON. Lay them out with `scripts/compose.mjs` (in this skill's dire
 - **Every connection has a short label** naming the operation or protocol (HTTPS, Query, Cache miss, Logs).
 - **Only draw connections you can stand behind.** The relationships in patterns.md are verified; confirm anything else in the azion-kb MCP or the Azion docs, or leave it out and say so in `notes`. `validate` checks geometry, not architecture.
 - **Never invent an icon.** Use exact catalog names; search with `npx -y azion-diagram icons --search <term>`.
+- **Competitor icons only for competitor services.** `aws-*`, `azure-*`, `cf-*`, and `gcp-*` stay `neutral`, live in their own boundary (never `AZION PLATFORM`), and carry the vendor's official name; prefix the vendor when it collides with an Azion name (`AWS WAF`). Rules and the equivalents table are in naming.md.
 
 ## CLI pitfalls
 

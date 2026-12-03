@@ -1,6 +1,6 @@
 {
   "name": "azion-diagram",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Create, validate, and render Azion architecture diagrams from agent-friendly JSON.",
   "type": "module",
   "license": "MIT",
@@ -37,6 +37,7 @@
   "files": [
     "dist",
     "assets",
+    "skill",
     "examples",
     "diagram.schema.json",
     "README.md",
@@ -47,7 +48,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json && node scripts/build-schema.mjs",
+    "build": "tsc -p tsconfig.json && node scripts/build-schema.mjs && node scripts/sync-skill.mjs",
     "test": "node --test test/*.test.mjs",
     "prepack": "npm run build",
     "check": "npm run build && npm test"

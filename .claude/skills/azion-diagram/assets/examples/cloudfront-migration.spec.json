@@ -1,0 +1,24 @@
+{
+  "id": "cloudfront-to-azion",
+  "title": "CloudFront to Azion migration",
+  "description": "Azion replaces CloudFront in front; S3 and EC2 stay in AWS as origins.",
+  "category": "Delivery",
+  "notes": "Conceptual. S3 and EC2 remain the origins; the reader configures them as origins in Applications.",
+  "nodes": [
+    { "id": "users", "label": "Users", "subtitle": "Web & mobile", "icon": "pi-users", "col": 0 },
+    { "id": "fw", "label": "Firewall", "subtitle": "WAF rules", "icon": "ai-edge-firewall", "col": 1 },
+    { "id": "app", "label": "Applications", "subtitle": "Cache & route", "icon": "ai-edge-application", "col": 2 },
+    { "id": "s3", "label": "S3", "subtitle": "Static assets", "icon": "aws-s3", "col": 3, "row": -1 },
+    { "id": "ec2", "label": "EC2", "subtitle": "API origin", "icon": "aws-ec2", "col": 3, "row": 1 }
+  ],
+  "edges": [
+    { "from": "users", "to": "fw", "label": "HTTPS" },
+    { "from": "fw", "to": "app", "label": "Allowed" },
+    { "from": "app", "to": "s3", "label": "Cache miss" },
+    { "from": "app", "to": "ec2", "label": "API" }
+  ],
+  "groups": [
+    { "id": "azion", "label": "AZION PLATFORM", "members": ["fw", "app"], "tone": "azion" },
+    { "id": "aws", "label": "AWS", "members": ["s3", "ec2"] }
+  ]
+}

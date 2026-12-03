@@ -1,5 +1,5 @@
 import { primitives } from '../generated/assets.js'
-import { iconSvg } from './icons.js'
+import { iconFamily, iconSvg, vendorFamilies } from './icons.js'
 import { canvasSize, nodeBounds } from './operations.js'
 import type { Diagram, DiagramNode, DiagramEdge, Bounds } from './types.js'
 export const WIDTH = 1120,
@@ -212,5 +212,12 @@ export function renderDiagram(
 }
 export function buildPrompt(diagram: Diagram) {
   const c = canvasSize(diagram)
-  return `Create an Azion system architecture diagram titled "${diagram.title}".\n\nPurpose: ${diagram.description}\n\nUse a ${c.width} × ${c.height} canvas with the Azion ${diagram.theme} theme, Sora typography, Proto Mono overlines, ${primitives.orange[500]} primary accents, and an ${diagram.gridSize ?? 8}px alignment grid. ${diagram.grid ? 'Include a subtle dot grid.' : 'Use a plain background.'} ${diagram.numbered ? 'Number the flow steps.' : 'Keep flows unnumbered.'}\n\nUse original Azion Webkit SVGs; preserve their proportions.\n\nNodes (top-left coordinates):\n${diagram.nodes.map((n) => `- ${n.id}: "${n.label}" (${n.subtitle || 'service'}), icon ${n.icon}, position (${n.x}, ${n.y}), size ${n.width ?? 152} × ${n.height ?? 96}, shape ${n.shape ?? 'card'}, ${n.tone} styling.`).join('\n') || '- No nodes defined.'}\n\nConnections:\n${diagram.edges.map((e) => `- ${e.from} → ${e.to}: "${e.label}", ${e.dashed ? 'dashed asynchronous' : 'solid request'} flow, ${e.routing ?? 'orthogonal'} routing, ${e.arrow ?? 'end'} arrows.`).join('\n') || '- No connections defined.'}\n\nBoundaries:\n${diagram.groups.map((g) => `- ${g.label}: x=${g.x}, y=${g.y}, width=${g.width}, height=${g.height}.`).join('\n') || '- No boundaries defined.'}\n\nArchitecture notes: ${diagram.notes}\n\nKeep labels readable and connectors clear of nodes. Do not invent product capabilities or connections. Provide editable diagram JSON plus a self-contained SVG and HTML preview with embedded assets.`
+  return `Create an Azion system architecture diagram titled "${diagram.title}".\n\nPurpose: ${diagram.description}\n\nUse a ${c.width} × ${c.height} canvas with the Azion ${diagram.theme} theme, Sora typography, Proto Mono overlines, ${primitives.orange[500]} primary accents, and an ${diagram.gridSize ?? 8}px alignment grid. ${diagram.grid ? 'Include a subtle dot grid.' : 'Use a plain background.'} ${diagram.numbered ? 'Number the flow steps.' : 'Keep flows unnumbered.'}\n\n${iconSourceNote(diagram)}\n\nNodes (top-left coordinates):\n${diagram.nodes.map((n) => `- ${n.id}: "${n.label}" (${n.subtitle || 'service'}), icon ${n.icon}, position (${n.x}, ${n.y}), size ${n.width ?? 152} × ${n.height ?? 96}, shape ${n.shape ?? 'card'}, ${n.tone} styling.`).join('\n') || '- No nodes defined.'}\n\nConnections:\n${diagram.edges.map((e) => `- ${e.from} → ${e.to}: "${e.label}", ${e.dashed ? 'dashed asynchronous' : 'solid request'} flow, ${e.routing ?? 'orthogonal'} routing, ${e.arrow ?? 'end'} arrows.`).join('\n') || '- No connections defined.'}\n\nBoundaries:\n${diagram.groups.map((g) => `- ${g.label}: x=${g.x}, y=${g.y}, width=${g.width}, height=${g.height}.`).join('\n') || '- No boundaries defined.'}\n\nArchitecture notes: ${diagram.notes}\n\nKeep labels readable and connectors clear of nodes. Do not invent product capabilities or connections. Provide editable diagram JSON plus a self-contained SVG and HTML preview with embedded assets.`
+}
+function iconSourceNote(diagram: Diagram) {
+  const used = new Set(diagram.nodes.map((n) => iconFamily(n.icon)))
+  const vendors = vendorFamilies.filter((f) => used.has(f.family))
+  if (!vendors.length) return 'Use original Azion Webkit SVGs; preserve their proportions.'
+  const prefixes = vendors.map((f) => `${f.prefix}*`).join(', ')
+  return `Use original Azion Webkit SVGs for ai-* and pi-* icons, and the vendors' official architecture icons for ${prefixes} (${vendors.map((f) => f.vendor).join(', ')}); preserve their proportions and colors, and use each vendor icon only for that vendor's service.`
 }

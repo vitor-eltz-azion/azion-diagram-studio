@@ -105,7 +105,10 @@ const slug = (title) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '')
     .slice(0, 80) || 'diagram'
-const isProduct = (n) => Boolean(PRODUCT_ICONS[n.icon]) || PRODUCT_NAMES.has(n.label)
+const VENDORS = { aws: 'AWS', azure: 'Azure', cf: 'Cloudflare', gcp: 'Google Cloud' }
+const vendorOf = (icon) => VENDORS[/^(aws|azure|cf|gcp)-/.exec(icon ?? '')?.[1]]
+const isProduct = (n) =>
+  !vendorOf(n.icon) && (Boolean(PRODUCT_ICONS[n.icon]) || PRODUCT_NAMES.has(n.label))
 
 async function readJson(file) {
   if (!file) throw new Error('Pass a spec or diagram file, or - for stdin.')
@@ -379,7 +382,7 @@ function lint(d) {
     ['description', d.description],
     ['notes', d.notes],
     ...(d.nodes ?? []).flatMap((n) => [
-      [`nodes.${n.id}.label`, n.label],
+      ...(vendorOf(n.icon) ? [] : [[`nodes.${n.id}.label`, n.label]]),
       [`nodes.${n.id}.subtitle`, n.subtitle],
     ]),
     ...(d.edges ?? []).map((e) => [`edges.${e.id}.label`, e.label]),
@@ -419,14 +422,32 @@ function lint(d) {
       warnings.push(`nodes.${n.id}.tone: Azion products use tone "azion".`)
     if (!isProduct(n) && n.tone === 'azion')
       warnings.push(`nodes.${n.id}.tone: "${n.label}" is not an Azion product; use tone "neutral".`)
+    const vendor = vendorOf(n.icon)
+    if (vendor && PRODUCT_NAMES.has(n.label))
+      warnings.push(
+        `nodes.${n.id}.label: "${n.label}" is also an Azion product; write "${vendor} ${n.label}" so readers can't confuse them.`
+      )
     if ((n.label ?? '').length > 18)
       warnings.push(`nodes.${n.id}.label: over 18 characters, so the text shrinks; shorten it.`)
     if ((n.subtitle ?? '').length > 24)
       warnings.push(`nodes.${n.id}.subtitle: over 24 characters, so the text shrinks; shorten it.`)
   }
-  for (const g of d.groups ?? [])
+  for (const g of d.groups ?? []) {
     if (g.label !== g.label.toUpperCase())
       warnings.push(`groups.${g.id}.label: boundary labels are uppercase overlines.`)
+    if (!/AZION/i.test(g.label)) continue
+    for (const n of d.nodes ?? [])
+      if (
+        vendorOf(n.icon) &&
+        n.x >= g.x &&
+        n.y >= g.y &&
+        n.x + width(n) <= g.x + g.width &&
+        n.y + height(n) <= g.y + g.height
+      )
+        warnings.push(
+          `nodes.${n.id}: ${vendorOf(n.icon)} icons never sit inside ${g.label}; move the node to its own boundary (for example ${vendorOf(n.icon).toUpperCase()}).`
+        )
+  }
 
   const byId = new Map((d.nodes ?? []).map((n) => [n.id, n]))
   const labels = []
